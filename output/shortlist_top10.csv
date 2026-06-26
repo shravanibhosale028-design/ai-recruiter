@@ -1,0 +1,11 @@
+Rank,Candidate ID,Name,Current Title,YOE,Final Score,Tier,Hard Req,Behavioral,LLM Score,Verdict,Top Skills,Companies
+1,C012,Meera Krishnan,Staff ML Engineer,13,0.83,Strong Yes,1.0,0.894,0.98,Strong 13-yr ML candidate with broad technical coverage.,MLOps; TensorFlow; PyTorch; LightGBM; Python; Scikit-learn,Freshworks; Infosys; CRED; Razorpay
+2,C034,Anjali Mishra,Staff ML Engineer,12,0.797,Strong Yes,1.0,0.65,0.98,Strong 12-yr ML candidate with broad technical coverage.,Machine Learning; PyTorch; TensorFlow; Computer Vision; Python; XGBoost,Wipro; Zoho; MakeMyTrip
+3,C019,Gaurav Tiwari,Senior ML Engineer,6,0.782,Strong Yes,1.0,0.82,0.946,Strong 6-yr ML candidate with broad technical coverage.,XGBoost; NLP; Python; Power BI; dbt; Airflow,MakeMyTrip
+4,C016,Tanvi Desai,Data Scientist,12,0.781,Strong Yes,1.0,0.764,0.98,Strong 12-yr ML candidate with broad technical coverage.,PyTorch; Computer Vision; NLP; MLOps; Python; Machine Learning,PhonePe
+5,C029,Akash Yadav,Staff ML Engineer,8,0.779,Strong Yes,1.0,0.458,0.98,Strong 8-yr ML candidate with broad technical coverage.,Python; TensorFlow; XGBoost; MLOps; LightGBM; Hadoop,Wipro; Paytm; Nykaa; Dream11
+6,C004,Sneha Iyer,Staff ML Engineer,9,0.778,Strong Yes,0.8,0.861,0.98,Strong 9-yr ML candidate with broad technical coverage.,Computer Vision; Scikit-learn; LightGBM; Pandas; ETL; GCP,PhonePe; InMobi; Meesho
+7,C026,Ayesha Khan,Data Scientist,10,0.771,Strong Yes,1.0,0.667,0.98,Strong 10-yr ML candidate with broad technical coverage.,Python; Deep Learning; PyTorch; MLOps; Machine Learning; Airflow,InMobi; Amazon; Freshworks; PolicyBazaar
+8,C023,Souvik Das,AI Research Engineer,10,0.765,Strong Yes,1.0,0.759,0.98,Strong 10-yr ML candidate with broad technical coverage.,MLOps; Deep Learning; Machine Learning; Python; Computer Vision; SQL,Microsoft
+9,C030,Kavya Reddy,Senior Data Scientist,10,0.761,Strong Yes,0.8,0.875,0.98,Strong 10-yr ML candidate with broad technical coverage.,NLP; Machine Learning; XGBoost; PyTorch; Scikit-learn; Deep Learning,InMobi; Nykaa; Meesho; Swiggy
+10,C017,Nikhil Rajan,Senior ML Engineer,10,0.756,Strong Yes,0.8,0.861,0.98,Strong 10-yr ML candidate with broad technical coverage.,TensorFlow; MLOps; PyTorch; Pandas; NumPy; Spark,Amazon; MakeMyTrip; Ola; Meesho

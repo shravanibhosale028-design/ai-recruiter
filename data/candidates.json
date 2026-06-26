@@ -1,0 +1,3395 @@
+[
+  {
+    "candidate_id": "C001",
+    "name": "Arjun Mehta",
+    "current_title": "AI Research Engineer",
+    "years_experience": 11,
+    "seniority_tier": "staff",
+    "skills": [
+      "Python",
+      "PyTorch",
+      "TensorFlow",
+      "NumPy",
+      "Pandas",
+      "Terraform",
+      "Transformer architectures",
+      "Causal ML",
+      "Stakeholder communication"
+    ],
+    "education": {
+      "degree": "B.Tech",
+      "field": "Statistics",
+      "institution": "IIIT Hyderabad"
+    },
+    "companies": [
+      "Zomato",
+      "Microsoft",
+      "Flipkart"
+    ],
+    "career_progression": "Steady growth with increasing scope",
+    "achievements": [
+      "Led team of 6 to build recommendation engine reducing costs by 32%",
+      "Published research at KDD",
+      "Built ML platform serving 27M+ users"
+    ],
+    "platform_activity": {
+      "github_repos": 50,
+      "github_stars": 2405,
+      "kaggle_rank": "Master",
+      "linkedin_connections": 739,
+      "blog_posts": 3,
+      "open_source_contributions": true
+    },
+    "certifications": [
+      "AWS Certified ML Specialty",
+      "TensorFlow Developer Certificate",
+      "Databricks Certified Associate"
+    ],
+    "projects": [
+      {
+        "name": "TextRank",
+        "description": "End-to-end ML pipeline for churn prediction with 92% AUC",
+        "tech_stack": [
+          "AWS",
+          "GCP",
+          "Python",
+          "FastAPI"
+        ]
+      },
+      {
+        "name": "ChurnPredict",
+        "description": "Transformer-based document summarization on AWS Lambda",
+        "tech_stack": [
+          "GCP",
+          "Docker",
+          "FastAPI",
+          "PyTorch"
+        ]
+      },
+      {
+        "name": "ChurnPredict",
+        "description": "End-to-end ML pipeline for churn prediction with 92% AUC",
+        "tech_stack": [
+          "FastAPI",
+          "Docker",
+          "Python",
+          "AWS"
+        ]
+      }
+    ]
+  },
+  {
+    "candidate_id": "C002",
+    "name": "Priya Sharma",
+    "current_title": "Data Scientist",
+    "years_experience": 14,
+    "seniority_tier": "staff",
+    "skills": [
+      "XGBoost",
+      "PyTorch",
+      "LightGBM",
+      "ETL",
+      "NumPy",
+      "Tableau",
+      "Power BI",
+      "Linux",
+      "Azure",
+      "Causal ML",
+      "Transformer architectures",
+      "LLM fine-tuning",
+      "Stakeholder communication"
+    ],
+    "education": {
+      "degree": "M.S.",
+      "field": "Data Science",
+      "institution": "BITS Pilani"
+    },
+    "companies": [
+      "Flipkart"
+    ],
+    "career_progression": "Steady growth with increasing scope",
+    "achievements": [
+      "Led team of 4 to build recommendation engine reducing costs by 31%",
+      "Published research at EMNLP",
+      "Built ML platform serving 50M+ users",
+      "Top-2% Kaggle competition"
+    ],
+    "platform_activity": {
+      "github_repos": 38,
+      "github_stars": 4286,
+      "kaggle_rank": "Grandmaster",
+      "linkedin_connections": 1844,
+      "blog_posts": 10,
+      "open_source_contributions": true
+    },
+    "certifications": [
+      "Coursera Deep Learning Specialization",
+      "Databricks Certified Associate",
+      "Stanford NLP (Coursera)"
+    ],
+    "projects": [
+      {
+        "name": "TextRank",
+        "description": "Real-time fraud detection using GNNs, 10ms latency",
+        "tech_stack": [
+          "PyTorch",
+          "GCP"
+        ]
+      }
+    ]
+  },
+  {
+    "candidate_id": "C003",
+    "name": "Rohan Gupta",
+    "current_title": "Data Scientist",
+    "years_experience": 9,
+    "seniority_tier": "senior",
+    "skills": [
+      "Computer Vision",
+      "XGBoost",
+      "MLOps",
+      "Scikit-learn",
+      "Machine Learning",
+      "Power BI",
+      "dbt",
+      "Docker",
+      "LLM fine-tuning",
+      "Leadership"
+    ],
+    "education": {
+      "degree": "B.Tech",
+      "field": "Electronics Engineering",
+      "institution": "BITS Pilani"
+    },
+    "companies": [
+      "Amazon",
+      "Razorpay",
+      "Dream11"
+    ],
+    "career_progression": "Steady growth with increasing scope",
+    "achievements": [
+      "Led team of 5 to build forecasting platform reducing costs by 29%",
+      "Published research at ICLR",
+      "Built ML platform serving 34M+ users"
+    ],
+    "platform_activity": {
+      "github_repos": 12,
+      "github_stars": 1321,
+      "kaggle_rank": "Expert",
+      "linkedin_connections": 979,
+      "blog_posts": 0,
+      "open_source_contributions": false
+    },
+    "certifications": [
+      "Azure AI Engineer"
+    ],
+    "projects": [
+      {
+        "name": "TextRank",
+        "description": "Real-time fraud detection using GNNs, 10ms latency",
+        "tech_stack": [
+          "Docker",
+          "FastAPI"
+        ]
+      }
+    ]
+  },
+  {
+    "candidate_id": "C004",
+    "name": "Sneha Iyer",
+    "current_title": "Staff ML Engineer",
+    "years_experience": 9,
+    "seniority_tier": "senior",
+    "skills": [
+      "Computer Vision",
+      "Scikit-learn",
+      "LightGBM",
+      "Pandas",
+      "ETL",
+      "GCP",
+      "Docker",
+      "Linux",
+      "Transformer architectures",
+      "Causal ML",
+      "RLHF",
+      "Mentorship"
+    ],
+    "education": {
+      "degree": "M.Tech",
+      "field": "Electronics Engineering",
+      "institution": "NIT Trichy"
+    },
+    "companies": [
+      "PhonePe",
+      "InMobi",
+      "Meesho"
+    ],
+    "career_progression": "Steady growth with increasing scope",
+    "achievements": [
+      "Led team of 3 to build forecasting platform reducing costs by 40%",
+      "Published research at KDD",
+      "Built ML platform serving 11M+ users"
+    ],
+    "platform_activity": {
+      "github_repos": 25,
+      "github_stars": 1668,
+      "kaggle_rank": "Master",
+      "linkedin_connections": 947,
+      "blog_posts": 14,
+      "open_source_contributions": true
+    },
+    "certifications": [
+      "Google Professional ML Engineer"
+    ],
+    "projects": [
+      {
+        "name": "TextRank",
+        "description": "End-to-end ML pipeline for churn prediction with 92% AUC",
+        "tech_stack": [
+          "GCP",
+          "FastAPI",
+          "PyTorch",
+          "Python"
+        ]
+      }
+    ]
+  },
+  {
+    "candidate_id": "C005",
+    "name": "Vikram Nair",
+    "current_title": "Research Scientist",
+    "years_experience": 2,
+    "seniority_tier": "junior",
+    "skills": [
+      "TensorFlow",
+      "Machine Learning",
+      "Python",
+      "Pandas",
+      "Power BI",
+      "Spark",
+      "Linux",
+      "CI/CD",
+      "GCP",
+      "Mentorship"
+    ],
+    "education": {
+      "degree": "B.E.",
+      "field": "Statistics",
+      "institution": "IIT Delhi"
+    },
+    "companies": [
+      "InMobi"
+    ],
+    "career_progression": "Early career with solid fundamentals",
+    "achievements": [],
+    "platform_activity": {
+      "github_repos": 29,
+      "github_stars": 36,
+      "kaggle_rank": "Contributor",
+      "linkedin_connections": 775,
+      "blog_posts": 13,
+      "open_source_contributions": false
+    },
+    "certifications": [
+      "Stanford NLP (Coursera)",
+      "Databricks Certified Associate",
+      "AWS Certified ML Specialty"
+    ],
+    "projects": [
+      {
+        "name": "ChurnPredict",
+        "description": "End-to-end ML pipeline for churn prediction with 92% AUC",
+        "tech_stack": [
+          "PyTorch",
+          "Docker",
+          "Python"
+        ]
+      },
+      {
+        "name": "FraudShield",
+        "description": "Real-time fraud detection using GNNs, 10ms latency",
+        "tech_stack": [
+          "GCP",
+          "AWS"
+        ]
+      },
+      {
+        "name": "FraudShield",
+        "description": "Multi-modal recommendation system",
+        "tech_stack": [
+          "Docker",
+          "AWS"
+        ]
+      }
+    ]
+  },
+  {
+    "candidate_id": "C006",
+    "name": "Ananya Rao",
+    "current_title": "Staff ML Engineer",
+    "years_experience": 4,
+    "seniority_tier": "mid",
+    "skills": [
+      "LightGBM",
+      "NLP",
+      "Machine Learning",
+      "Power BI",
+      "SQL",
+      "GCP",
+      "Leadership"
+    ],
+    "education": {
+      "degree": "B.Tech",
+      "field": "Data Science",
+      "institution": "BITS Pilani"
+    },
+    "companies": [
+      "Razorpay",
+      "Dream11"
+    ],
+    "career_progression": "Early career with solid fundamentals",
+    "achievements": [
+      "Led team of 3 to build forecasting platform reducing costs by 38%"
+    ],
+    "platform_activity": {
+      "github_repos": 46,
+      "github_stars": 268,
+      "kaggle_rank": "Grandmaster",
+      "linkedin_connections": 1546,
+      "blog_posts": 15,
+      "open_source_contributions": true
+    },
+    "certifications": [
+      "TensorFlow Developer Certificate"
+    ],
+    "projects": [
+      {
+        "name": "ChurnPredict",
+        "description": "End-to-end ML pipeline for churn prediction with 92% AUC",
+        "tech_stack": [
+          "Docker",
+          "Python",
+          "GCP",
+          "PyTorch"
+        ]
+      }
+    ]
+  },
+  {
+    "candidate_id": "C007",
+    "name": "Karan Singh",
+    "current_title": "ML Engineer",
+    "years_experience": 8,
+    "seniority_tier": "senior",
+    "skills": [
+      "Python",
+      "NLP",
+      "Machine Learning",
+      "Deep Learning",
+      "Tableau",
+      "Pandas",
+      "REST APIs",
+      "Kubernetes",
+      "LLM fine-tuning",
+      "Graph Neural Networks",
+      "Transformer architectures",
+      "Leadership"
+    ],
+    "education": {
+      "degree": "M.S.",
+      "field": "Data Science",
+      "institution": "IISc Bangalore"
+    },
+    "companies": [
+      "Infosys"
+    ],
+    "career_progression": "Steady growth with increasing scope",
+    "achievements": [
+      "Led team of 4 to build recommendation engine reducing costs by 31%",
+      "Published research at EMNLP",
+      "Built ML platform serving 16M+ users"
+    ],
+    "platform_activity": {
+      "github_repos": 31,
+      "github_stars": 1446,
+      "kaggle_rank": "Grandmaster",
+      "linkedin_connections": 1322,
+      "blog_posts": 3,
+      "open_source_contributions": true
+    },
+    "certifications": [
+      "Azure AI Engineer"
+    ],
+    "projects": [
+      {
+        "name": "FraudShield",
+        "description": "Transformer-based document summarization on AWS Lambda",
+        "tech_stack": [
+          "FastAPI",
+          "Docker"
+        ]
+      },
+      {
+        "name": "TextRank",
+        "description": "Real-time fraud detection using GNNs, 10ms latency",
+        "tech_stack": [
+          "GCP",
+          "Docker",
+          "Python"
+        ]
+      }
+    ]
+  },
+  {
+    "candidate_id": "C008",
+    "name": "Divya Menon",
+    "current_title": "ML Engineer",
+    "years_experience": 11,
+    "seniority_tier": "staff",
+    "skills": [
+      "MLOps",
+      "Machine Learning",
+      "Deep Learning",
+      "PyTorch",
+      "Python",
+      "Power BI",
+      "NumPy",
+      "Azure",
+      "Terraform",
+      "GCP",
+      "RAG",
+      "LLM fine-tuning",
+      "Causal ML",
+      "Agile/Scrum",
+      "Cross-functional collaboration"
+    ],
+    "education": {
+      "degree": "B.E.",
+      "field": "Electronics Engineering",
+      "institution": "IIIT Hyderabad"
+    },
+    "companies": [
+      "Amazon"
+    ],
+    "career_progression": "Steady growth with increasing scope",
+    "achievements": [
+      "Led team of 8 to build NLP pipeline reducing costs by 11%",
+      "Published research at NeurIPS",
+      "Built ML platform serving 22M+ users",
+      "Top-3% Kaggle competition"
+    ],
+    "platform_activity": {
+      "github_repos": 6,
+      "github_stars": 1256,
+      "kaggle_rank": "Grandmaster",
+      "linkedin_connections": 1985,
+      "blog_posts": 4,
+      "open_source_contributions": true
+    },
+    "certifications": [
+      "Azure AI Engineer",
+      "Stanford NLP (Coursera)"
+    ],
+    "projects": [
+      {
+        "name": "RecoEngine",
+        "description": "Real-time fraud detection using GNNs, 10ms latency",
+        "tech_stack": [
+          "Docker",
+          "PyTorch"
+        ]
+      }
+    ]
+  },
+  {
+    "candidate_id": "C009",
+    "name": "Aditya Kumar",
+    "current_title": "Senior Data Scientist",
+    "years_experience": 13,
+    "seniority_tier": "staff",
+    "skills": [
+      "Scikit-learn",
+      "TensorFlow",
+      "Computer Vision",
+      "Pandas",
+      "ETL",
+      "Airflow",
+      "Hadoop",
+      "GCP",
+      "AWS",
+      "RLHF",
+      "Stakeholder communication"
+    ],
+    "education": {
+      "degree": "B.E.",
+      "field": "Computer Science",
+      "institution": "VIT"
+    },
+    "companies": [
+      "Flipkart",
+      "Zerodha"
+    ],
+    "career_progression": "Steady growth with increasing scope",
+    "achievements": [
+      "Led team of 8 to build forecasting platform reducing costs by 35%",
+      "Published research at ICML",
+      "Built ML platform serving 18M+ users"
+    ],
+    "platform_activity": {
+      "github_repos": 24,
+      "github_stars": 6533,
+      "kaggle_rank": "Grandmaster",
+      "linkedin_connections": 675,
+      "blog_posts": 7,
+      "open_source_contributions": true
+    },
+    "certifications": [],
+    "projects": [
+      {
+        "name": "FraudShield",
+        "description": "Multi-modal recommendation system",
+        "tech_stack": [
+          "Docker",
+          "Python",
+          "PyTorch"
+        ]
+      },
+      {
+        "name": "TextRank",
+        "description": "Multi-modal recommendation system",
+        "tech_stack": [
+          "GCP",
+          "Docker",
+          "Python",
+          "AWS"
+        ]
+      },
+      {
+        "name": "TextRank",
+        "description": "Real-time fraud detection using GNNs, 10ms latency",
+        "tech_stack": [
+          "Docker",
+          "Python",
+          "GCP",
+          "PyTorch"
+        ]
+      }
+    ]
+  },
+  {
+    "candidate_id": "C010",
+    "name": "Pooja Patel",
+    "current_title": "Staff ML Engineer",
+    "years_experience": 7,
+    "seniority_tier": "senior",
+    "skills": [
+      "Scikit-learn",
+      "XGBoost",
+      "NLP",
+      "Machine Learning",
+      "TensorFlow",
+      "Spark",
+      "Hadoop",
+      "SQL",
+      "ETL",
+      "Docker",
+      "Git",
+      "Terraform",
+      "GCP",
+      "RLHF",
+      "Transformer architectures",
+      "Mentorship",
+      "Agile/Scrum"
+    ],
+    "education": {
+      "degree": "M.S.",
+      "field": "Electronics Engineering",
+      "institution": "IIT Madras"
+    },
+    "companies": [
+      "Dream11",
+      "InMobi"
+    ],
+    "career_progression": "Steady growth with increasing scope",
+    "achievements": [
+      "Led team of 7 to build NLP pipeline reducing costs by 26%",
+      "Published research at EMNLP",
+      "Top-3% Kaggle competition"
+    ],
+    "platform_activity": {
+      "github_repos": 26,
+      "github_stars": 1458,
+      "kaggle_rank": "Expert",
+      "linkedin_connections": 1437,
+      "blog_posts": 5,
+      "open_source_contributions": false
+    },
+    "certifications": [
+      "Azure AI Engineer",
+      "AWS Certified ML Specialty",
+      "TensorFlow Developer Certificate"
+    ],
+    "projects": [
+      {
+        "name": "FraudShield",
+        "description": "Multi-modal recommendation system",
+        "tech_stack": [
+          "GCP",
+          "Docker",
+          "AWS",
+          "FastAPI"
+        ]
+      },
+      {
+        "name": "RecoEngine",
+        "description": "Real-time fraud detection using GNNs, 10ms latency",
+        "tech_stack": [
+          "AWS",
+          "FastAPI",
+          "Python",
+          "GCP"
+        ]
+      }
+    ]
+  },
+  {
+    "candidate_id": "C011",
+    "name": "Siddharth Joshi",
+    "current_title": "Staff ML Engineer",
+    "years_experience": 9,
+    "seniority_tier": "senior",
+    "skills": [
+      "Machine Learning",
+      "TensorFlow",
+      "PyTorch",
+      "Computer Vision",
+      "XGBoost",
+      "NumPy",
+      "SQL",
+      "GCP",
+      "Graph Neural Networks",
+      "Transformer architectures",
+      "Leadership",
+      "Stakeholder communication"
+    ],
+    "education": {
+      "degree": "M.Tech",
+      "field": "Statistics",
+      "institution": "Anna University"
+    },
+    "companies": [
+      "TCS",
+      "MakeMyTrip",
+      "Ola",
+      "Amazon"
+    ],
+    "career_progression": "Steady growth with increasing scope",
+    "achievements": [
+      "Led team of 5 to build forecasting platform reducing costs by 17%",
+      "Published research at ICML",
+      "Built ML platform serving 42M+ users",
+      "Top-1% Kaggle competition"
+    ],
+    "platform_activity": {
+      "github_repos": 31,
+      "github_stars": 1571,
+      "kaggle_rank": null,
+      "linkedin_connections": 323,
+      "blog_posts": 14,
+      "open_source_contributions": false
+    },
+    "certifications": [
+      "Azure AI Engineer",
+      "Databricks Certified Associate",
+      "Stanford NLP (Coursera)"
+    ],
+    "projects": [
+      {
+        "name": "TimeSeer",
+        "description": "Multi-modal recommendation system",
+        "tech_stack": [
+          "PyTorch",
+          "AWS"
+        ]
+      },
+      {
+        "name": "RecoEngine",
+        "description": "Transformer-based document summarization on AWS Lambda",
+        "tech_stack": [
+          "PyTorch",
+          "Docker"
+        ]
+      }
+    ]
+  },
+  {
+    "candidate_id": "C012",
+    "name": "Meera Krishnan",
+    "current_title": "Staff ML Engineer",
+    "years_experience": 13,
+    "seniority_tier": "staff",
+    "skills": [
+      "MLOps",
+      "TensorFlow",
+      "PyTorch",
+      "LightGBM",
+      "Python",
+      "Scikit-learn",
+      "Spark",
+      "Hadoop",
+      "ETL",
+      "Git",
+      "Kubernetes",
+      "AWS",
+      "LLM fine-tuning",
+      "Stakeholder communication",
+      "Mentorship"
+    ],
+    "education": {
+      "degree": "B.E.",
+      "field": "Electronics Engineering",
+      "institution": "IIT Bombay"
+    },
+    "companies": [
+      "Freshworks",
+      "Infosys",
+      "CRED",
+      "Razorpay"
+    ],
+    "career_progression": "Steady growth with increasing scope",
+    "achievements": [
+      "Led team of 5 to build NLP pipeline reducing costs by 27%",
+      "Published research at ICLR",
+      "Built ML platform serving 27M+ users"
+    ],
+    "platform_activity": {
+      "github_repos": 50,
+      "github_stars": 1026,
+      "kaggle_rank": "Grandmaster",
+      "linkedin_connections": 848,
+      "blog_posts": 13,
+      "open_source_contributions": true
+    },
+    "certifications": [
+      "Google Professional ML Engineer",
+      "TensorFlow Developer Certificate",
+      "Coursera Deep Learning Specialization"
+    ],
+    "projects": [
+      {
+        "name": "ChurnPredict",
+        "description": "Multi-modal recommendation system",
+        "tech_stack": [
+          "PyTorch",
+          "AWS",
+          "FastAPI"
+        ]
+      },
+      {
+        "name": "RecoEngine",
+        "description": "Real-time fraud detection using GNNs, 10ms latency",
+        "tech_stack": [
+          "GCP",
+          "Python",
+          "AWS",
+          "Docker"
+        ]
+      }
+    ]
+  },
+  {
+    "candidate_id": "C013",
+    "name": "Rahul Verma",
+    "current_title": "Data Scientist",
+    "years_experience": 10,
+    "seniority_tier": "staff",
+    "skills": [
+      "Machine Learning",
+      "XGBoost",
+      "Deep Learning",
+      "NumPy",
+      "SQL",
+      "Hadoop",
+      "FastAPI",
+      "GCP",
+      "CI/CD",
+      "Linux",
+      "RLHF",
+      "RAG",
+      "Agile/Scrum",
+      "Cross-functional collaboration"
+    ],
+    "education": {
+      "degree": "M.Tech",
+      "field": "Statistics",
+      "institution": "IIT Bombay"
+    },
+    "companies": [
+      "Ola",
+      "Microsoft"
+    ],
+    "career_progression": "Steady growth with increasing scope",
+    "achievements": [
+      "Led team of 7 to build fraud detection system reducing costs by 40%",
+      "Published research at EMNLP",
+      "Built ML platform serving 15M+ users",
+      "Top-1% Kaggle competition"
+    ],
+    "platform_activity": {
+      "github_repos": 32,
+      "github_stars": 4352,
+      "kaggle_rank": "Master",
+      "linkedin_connections": 1421,
+      "blog_posts": 3,
+      "open_source_contributions": true
+    },
+    "certifications": [
+      "Databricks Certified Associate",
+      "TensorFlow Developer Certificate",
+      "Stanford NLP (Coursera)"
+    ],
+    "projects": [
+      {
+        "name": "TimeSeer",
+        "description": "End-to-end ML pipeline for churn prediction with 92% AUC",
+        "tech_stack": [
+          "Docker",
+          "Python"
+        ]
+      }
+    ]
+  },
+  {
+    "candidate_id": "C014",
+    "name": "Neha Bhat",
+    "current_title": "Principal Data Scientist",
+    "years_experience": 10,
+    "seniority_tier": "staff",
+    "skills": [
+      "PyTorch",
+      "Computer Vision",
+      "XGBoost",
+      "Spark",
+      "Pandas",
+      "Tableau",
+      "Azure",
+      "Graph Neural Networks",
+      "Transformer architectures",
+      "Causal ML",
+      "Mentorship",
+      "Leadership"
+    ],
+    "education": {
+      "degree": "B.E.",
+      "field": "Statistics",
+      "institution": "IIIT Hyderabad"
+    },
+    "companies": [
+      "Lenskart",
+      "Zoho"
+    ],
+    "career_progression": "Steady growth with increasing scope",
+    "achievements": [
+      "Led team of 2 to build NLP pipeline reducing costs by 10%",
+      "Published research at ICLR",
+      "Built ML platform serving 32M+ users"
+    ],
+    "platform_activity": {
+      "github_repos": 43,
+      "github_stars": 5919,
+      "kaggle_rank": "Grandmaster",
+      "linkedin_connections": 603,
+      "blog_posts": 15,
+      "open_source_contributions": false
+    },
+    "certifications": [
+      "Stanford NLP (Coursera)",
+      "Databricks Certified Associate",
+      "Azure AI Engineer"
+    ],
+    "projects": [
+      {
+        "name": "TextRank",
+        "description": "Real-time fraud detection using GNNs, 10ms latency",
+        "tech_stack": [
+          "Docker",
+          "AWS"
+        ]
+      },
+      {
+        "name": "FraudShield",
+        "description": "Multi-modal recommendation system",
+        "tech_stack": [
+          "GCP",
+          "AWS",
+          "Docker",
+          "Python"
+        ]
+      }
+    ]
+  },
+  {
+    "candidate_id": "C015",
+    "name": "Amit Saxena",
+    "current_title": "AI Research Engineer",
+    "years_experience": 8,
+    "seniority_tier": "senior",
+    "skills": [
+      "Deep Learning",
+      "LightGBM",
+      "TensorFlow",
+      "Scikit-learn",
+      "XGBoost",
+      "ETL",
+      "Hadoop",
+      "Power BI",
+      "Git",
+      "Transformer architectures",
+      "Leadership"
+    ],
+    "education": {
+      "degree": "M.Tech",
+      "field": "Data Science",
+      "institution": "NIT Trichy"
+    },
+    "companies": [
+      "InMobi",
+      "Nykaa",
+      "CRED"
+    ],
+    "career_progression": "Steady growth with increasing scope",
+    "achievements": [
+      "Led team of 7 to build forecasting platform reducing costs by 30%",
+      "Published research at ICLR",
+      "Built ML platform serving 29M+ users",
+      "Top-1% Kaggle competition"
+    ],
+    "platform_activity": {
+      "github_repos": 32,
+      "github_stars": 1100,
+      "kaggle_rank": "Master",
+      "linkedin_connections": 1183,
+      "blog_posts": 11,
+      "open_source_contributions": false
+    },
+    "certifications": [
+      "TensorFlow Developer Certificate",
+      "Databricks Certified Associate"
+    ],
+    "projects": [
+      {
+        "name": "TextRank",
+        "description": "Transformer-based document summarization on AWS Lambda",
+        "tech_stack": [
+          "FastAPI",
+          "Python",
+          "PyTorch"
+        ]
+      },
+      {
+        "name": "TextRank",
+        "description": "End-to-end ML pipeline for churn prediction with 92% AUC",
+        "tech_stack": [
+          "GCP",
+          "FastAPI",
+          "PyTorch",
+          "Python"
+        ]
+      }
+    ]
+  },
+  {
+    "candidate_id": "C016",
+    "name": "Tanvi Desai",
+    "current_title": "Data Scientist",
+    "years_experience": 12,
+    "seniority_tier": "staff",
+    "skills": [
+      "PyTorch",
+      "Computer Vision",
+      "NLP",
+      "MLOps",
+      "Python",
+      "Machine Learning",
+      "Spark",
+      "ETL",
+      "NumPy",
+      "Docker",
+      "Git",
+      "AWS",
+      "Transformer architectures",
+      "Causal ML",
+      "Stakeholder communication",
+      "Leadership"
+    ],
+    "education": {
+      "degree": "M.S.",
+      "field": "Data Science",
+      "institution": "IIT Delhi"
+    },
+    "companies": [
+      "PhonePe"
+    ],
+    "career_progression": "Steady growth with increasing scope",
+    "achievements": [
+      "Led team of 6 to build NLP pipeline reducing costs by 25%",
+      "Published research at ICLR",
+      "Built ML platform serving 29M+ users"
+    ],
+    "platform_activity": {
+      "github_repos": 33,
+      "github_stars": 1340,
+      "kaggle_rank": "Master",
+      "linkedin_connections": 201,
+      "blog_posts": 1,
+      "open_source_contributions": true
+    },
+    "certifications": [
+      "Stanford NLP (Coursera)"
+    ],
+    "projects": [
+      {
+        "name": "TextRank",
+        "description": "End-to-end ML pipeline for churn prediction with 92% AUC",
+        "tech_stack": [
+          "Python",
+          "GCP"
+        ]
+      },
+      {
+        "name": "RecoEngine",
+        "description": "Real-time fraud detection using GNNs, 10ms latency",
+        "tech_stack": [
+          "AWS",
+          "PyTorch",
+          "GCP",
+          "FastAPI"
+        ]
+      },
+      {
+        "name": "TimeSeer",
+        "description": "Multi-modal recommendation system",
+        "tech_stack": [
+          "GCP",
+          "PyTorch",
+          "Python"
+        ]
+      }
+    ]
+  },
+  {
+    "candidate_id": "C017",
+    "name": "Nikhil Rajan",
+    "current_title": "Senior ML Engineer",
+    "years_experience": 10,
+    "seniority_tier": "staff",
+    "skills": [
+      "TensorFlow",
+      "MLOps",
+      "PyTorch",
+      "Pandas",
+      "NumPy",
+      "Spark",
+      "Tableau",
+      "AWS",
+      "RLHF",
+      "Mentorship",
+      "Leadership"
+    ],
+    "education": {
+      "degree": "M.S.",
+      "field": "Electronics Engineering",
+      "institution": "NIT Trichy"
+    },
+    "companies": [
+      "Amazon",
+      "MakeMyTrip",
+      "Ola",
+      "Meesho"
+    ],
+    "career_progression": "Steady growth with increasing scope",
+    "achievements": [
+      "Led team of 3 to build NLP pipeline reducing costs by 32%",
+      "Published research at EMNLP",
+      "Built ML platform serving 45M+ users",
+      "Top-1% Kaggle competition"
+    ],
+    "platform_activity": {
+      "github_repos": 11,
+      "github_stars": 2885,
+      "kaggle_rank": "Master",
+      "linkedin_connections": 1910,
+      "blog_posts": 8,
+      "open_source_contributions": true
+    },
+    "certifications": [],
+    "projects": [
+      {
+        "name": "FraudShield",
+        "description": "Transformer-based document summarization on AWS Lambda",
+        "tech_stack": [
+          "PyTorch",
+          "GCP",
+          "Docker",
+          "FastAPI"
+        ]
+      }
+    ]
+  },
+  {
+    "candidate_id": "C018",
+    "name": "Swathi Pillai",
+    "current_title": "Research Scientist",
+    "years_experience": 2,
+    "seniority_tier": "junior",
+    "skills": [
+      "PyTorch",
+      "XGBoost",
+      "MLOps",
+      "LightGBM",
+      "TensorFlow",
+      "Python",
+      "SQL",
+      "Airflow",
+      "ETL",
+      "Hadoop",
+      "Docker",
+      "Kubernetes",
+      "GCP",
+      "Agile/Scrum"
+    ],
+    "education": {
+      "degree": "Ph.D.",
+      "field": "Data Science",
+      "institution": "BITS Pilani"
+    },
+    "companies": [
+      "Nykaa"
+    ],
+    "career_progression": "Early career with solid fundamentals",
+    "achievements": [
+      "Top-2% Kaggle competition"
+    ],
+    "platform_activity": {
+      "github_repos": 29,
+      "github_stars": 36,
+      "kaggle_rank": null,
+      "linkedin_connections": 1350,
+      "blog_posts": 15,
+      "open_source_contributions": true
+    },
+    "certifications": [
+      "TensorFlow Developer Certificate",
+      "Coursera Deep Learning Specialization",
+      "Stanford NLP (Coursera)"
+    ],
+    "projects": [
+      {
+        "name": "ChurnPredict",
+        "description": "Real-time fraud detection using GNNs, 10ms latency",
+        "tech_stack": [
+          "AWS",
+          "PyTorch",
+          "Docker"
+        ]
+      },
+      {
+        "name": "RecoEngine",
+        "description": "End-to-end ML pipeline for churn prediction with 92% AUC",
+        "tech_stack": [
+          "Python",
+          "Docker",
+          "GCP"
+        ]
+      }
+    ]
+  },
+  {
+    "candidate_id": "C019",
+    "name": "Gaurav Tiwari",
+    "current_title": "Senior ML Engineer",
+    "years_experience": 6,
+    "seniority_tier": "senior",
+    "skills": [
+      "XGBoost",
+      "NLP",
+      "Python",
+      "Power BI",
+      "dbt",
+      "Airflow",
+      "SQL",
+      "Git",
+      "FastAPI",
+      "RLHF",
+      "Causal ML",
+      "Transformer architectures",
+      "Agile/Scrum"
+    ],
+    "education": {
+      "degree": "M.Tech",
+      "field": "Mathematics",
+      "institution": "Anna University"
+    },
+    "companies": [
+      "MakeMyTrip"
+    ],
+    "career_progression": "Steady growth with increasing scope",
+    "achievements": [
+      "Led team of 4 to build forecasting platform reducing costs by 38%",
+      "Published research at ICLR"
+    ],
+    "platform_activity": {
+      "github_repos": 28,
+      "github_stars": 1224,
+      "kaggle_rank": "Master",
+      "linkedin_connections": 240,
+      "blog_posts": 7,
+      "open_source_contributions": true
+    },
+    "certifications": [
+      "AWS Certified ML Specialty",
+      "Databricks Certified Associate",
+      "Google Professional ML Engineer"
+    ],
+    "projects": [
+      {
+        "name": "TextRank",
+        "description": "Transformer-based document summarization on AWS Lambda",
+        "tech_stack": [
+          "AWS",
+          "PyTorch",
+          "FastAPI"
+        ]
+      },
+      {
+        "name": "RecoEngine",
+        "description": "Real-time fraud detection using GNNs, 10ms latency",
+        "tech_stack": [
+          "FastAPI",
+          "GCP",
+          "PyTorch"
+        ]
+      }
+    ]
+  },
+  {
+    "candidate_id": "C020",
+    "name": "Lakshmi Suresh",
+    "current_title": "Staff ML Engineer",
+    "years_experience": 14,
+    "seniority_tier": "staff",
+    "skills": [
+      "PyTorch",
+      "XGBoost",
+      "Scikit-learn",
+      "Hadoop",
+      "SQL",
+      "Tableau",
+      "ETL",
+      "Terraform",
+      "Linux",
+      "CI/CD",
+      "RLHF",
+      "Agile/Scrum",
+      "Mentorship"
+    ],
+    "education": {
+      "degree": "M.Tech",
+      "field": "Data Science",
+      "institution": "IIT Bombay"
+    },
+    "companies": [
+      "Lenskart",
+      "Freshworks",
+      "PolicyBazaar"
+    ],
+    "career_progression": "Steady growth with increasing scope",
+    "achievements": [
+      "Led team of 5 to build NLP pipeline reducing costs by 37%",
+      "Published research at ICML",
+      "Built ML platform serving 45M+ users"
+    ],
+    "platform_activity": {
+      "github_repos": 26,
+      "github_stars": 5021,
+      "kaggle_rank": "Grandmaster",
+      "linkedin_connections": 840,
+      "blog_posts": 4,
+      "open_source_contributions": false
+    },
+    "certifications": [],
+    "projects": [
+      {
+        "name": "TimeSeer",
+        "description": "Transformer-based document summarization on AWS Lambda",
+        "tech_stack": [
+          "AWS",
+          "Python"
+        ]
+      }
+    ]
+  },
+  {
+    "candidate_id": "C021",
+    "name": "Tarun Chandra",
+    "current_title": "Research Scientist",
+    "years_experience": 9,
+    "seniority_tier": "senior",
+    "skills": [
+      "Python",
+      "Deep Learning",
+      "XGBoost",
+      "Computer Vision",
+      "MLOps",
+      "TensorFlow",
+      "ETL",
+      "Airflow",
+      "Pandas",
+      "Linux",
+      "Git",
+      "REST APIs",
+      "Causal ML",
+      "RLHF",
+      "Mentorship"
+    ],
+    "education": {
+      "degree": "M.Tech",
+      "field": "Mathematics",
+      "institution": "IIT Bombay"
+    },
+    "companies": [
+      "Paytm"
+    ],
+    "career_progression": "Steady growth with increasing scope",
+    "achievements": [
+      "Led team of 7 to build NLP pipeline reducing costs by 17%",
+      "Published research at NeurIPS",
+      "Built ML platform serving 28M+ users",
+      "Top-1% Kaggle competition"
+    ],
+    "platform_activity": {
+      "github_repos": 5,
+      "github_stars": 240,
+      "kaggle_rank": "Master",
+      "linkedin_connections": 650,
+      "blog_posts": 11,
+      "open_source_contributions": false
+    },
+    "certifications": [
+      "Google Professional ML Engineer",
+      "Stanford NLP (Coursera)",
+      "Azure AI Engineer"
+    ],
+    "projects": [
+      {
+        "name": "TimeSeer",
+        "description": "Real-time fraud detection using GNNs, 10ms latency",
+        "tech_stack": [
+          "FastAPI",
+          "Python"
+        ]
+      },
+      {
+        "name": "TimeSeer",
+        "description": "Multi-modal recommendation system",
+        "tech_stack": [
+          "PyTorch",
+          "FastAPI",
+          "AWS",
+          "Docker"
+        ]
+      }
+    ]
+  },
+  {
+    "candidate_id": "C022",
+    "name": "Pallavi Nambiar",
+    "current_title": "AI Research Engineer",
+    "years_experience": 3,
+    "seniority_tier": "mid",
+    "skills": [
+      "LightGBM",
+      "PyTorch",
+      "MLOps",
+      "Computer Vision",
+      "SQL",
+      "dbt",
+      "Hadoop",
+      "ETL",
+      "Kubernetes",
+      "CI/CD",
+      "Mentorship",
+      "Agile/Scrum"
+    ],
+    "education": {
+      "degree": "M.Tech",
+      "field": "Data Science",
+      "institution": "VIT"
+    },
+    "companies": [
+      "Ola"
+    ],
+    "career_progression": "Early career with solid fundamentals",
+    "achievements": [],
+    "platform_activity": {
+      "github_repos": 26,
+      "github_stars": 237,
+      "kaggle_rank": "Master",
+      "linkedin_connections": 1221,
+      "blog_posts": 11,
+      "open_source_contributions": false
+    },
+    "certifications": [
+      "AWS Certified ML Specialty",
+      "Databricks Certified Associate"
+    ],
+    "projects": [
+      {
+        "name": "TextRank",
+        "description": "End-to-end ML pipeline for churn prediction with 92% AUC",
+        "tech_stack": [
+          "PyTorch",
+          "Python",
+          "AWS",
+          "FastAPI"
+        ]
+      },
+      {
+        "name": "FraudShield",
+        "description": "Transformer-based document summarization on AWS Lambda",
+        "tech_stack": [
+          "PyTorch",
+          "FastAPI"
+        ]
+      }
+    ]
+  },
+  {
+    "candidate_id": "C023",
+    "name": "Souvik Das",
+    "current_title": "AI Research Engineer",
+    "years_experience": 10,
+    "seniority_tier": "staff",
+    "skills": [
+      "MLOps",
+      "Deep Learning",
+      "Machine Learning",
+      "Python",
+      "Computer Vision",
+      "SQL",
+      "ETL",
+      "NumPy",
+      "Azure",
+      "Causal ML",
+      "RLHF",
+      "Stakeholder communication"
+    ],
+    "education": {
+      "degree": "M.S.",
+      "field": "Computer Science",
+      "institution": "VIT"
+    },
+    "companies": [
+      "Microsoft"
+    ],
+    "career_progression": "Steady growth with increasing scope",
+    "achievements": [
+      "Led team of 6 to build NLP pipeline reducing costs by 36%",
+      "Published research at ICML",
+      "Built ML platform serving 17M+ users",
+      "Top-4% Kaggle competition"
+    ],
+    "platform_activity": {
+      "github_repos": 50,
+      "github_stars": 1582,
+      "kaggle_rank": "Grandmaster",
+      "linkedin_connections": 512,
+      "blog_posts": 12,
+      "open_source_contributions": false
+    },
+    "certifications": [],
+    "projects": [
+      {
+        "name": "ChurnPredict",
+        "description": "Transformer-based document summarization on AWS Lambda",
+        "tech_stack": [
+          "Python",
+          "AWS",
+          "Docker",
+          "GCP"
+        ]
+      },
+      {
+        "name": "TextRank",
+        "description": "Multi-modal recommendation system",
+        "tech_stack": [
+          "Docker",
+          "Python",
+          "FastAPI",
+          "AWS"
+        ]
+      }
+    ]
+  },
+  {
+    "candidate_id": "C024",
+    "name": "Ritu Agarwal",
+    "current_title": "Staff ML Engineer",
+    "years_experience": 1,
+    "seniority_tier": "junior",
+    "skills": [
+      "Computer Vision",
+      "TensorFlow",
+      "Machine Learning",
+      "LightGBM",
+      "Scikit-learn",
+      "Airflow",
+      "Pandas",
+      "NumPy",
+      "Docker",
+      "Leadership",
+      "Cross-functional collaboration"
+    ],
+    "education": {
+      "degree": "B.E.",
+      "field": "Mathematics",
+      "institution": "Anna University"
+    },
+    "companies": [
+      "Nykaa"
+    ],
+    "career_progression": "Early career with solid fundamentals",
+    "achievements": [
+      "Top-2% Kaggle competition"
+    ],
+    "platform_activity": {
+      "github_repos": 49,
+      "github_stars": 6,
+      "kaggle_rank": null,
+      "linkedin_connections": 1538,
+      "blog_posts": 4,
+      "open_source_contributions": false
+    },
+    "certifications": [],
+    "projects": [
+      {
+        "name": "TimeSeer",
+        "description": "Multi-modal recommendation system",
+        "tech_stack": [
+          "Python",
+          "Docker",
+          "FastAPI"
+        ]
+      },
+      {
+        "name": "RecoEngine",
+        "description": "Multi-modal recommendation system",
+        "tech_stack": [
+          "Docker",
+          "Python"
+        ]
+      }
+    ]
+  },
+  {
+    "candidate_id": "C025",
+    "name": "Harish Babu",
+    "current_title": "Senior ML Engineer",
+    "years_experience": 11,
+    "seniority_tier": "staff",
+    "skills": [
+      "NLP",
+      "Scikit-learn",
+      "Python",
+      "XGBoost",
+      "Deep Learning",
+      "Pandas",
+      "dbt",
+      "Linux",
+      "Causal ML",
+      "Cross-functional collaboration"
+    ],
+    "education": {
+      "degree": "Ph.D.",
+      "field": "Statistics",
+      "institution": "NIT Trichy"
+    },
+    "companies": [
+      "OYO",
+      "Microsoft",
+      "Swiggy"
+    ],
+    "career_progression": "Steady growth with increasing scope",
+    "achievements": [
+      "Led team of 3 to build recommendation engine reducing costs by 35%",
+      "Published research at KDD",
+      "Built ML platform serving 14M+ users"
+    ],
+    "platform_activity": {
+      "github_repos": 2,
+      "github_stars": 6945,
+      "kaggle_rank": "Grandmaster",
+      "linkedin_connections": 617,
+      "blog_posts": 4,
+      "open_source_contributions": true
+    },
+    "certifications": [
+      "Stanford NLP (Coursera)",
+      "Google Professional ML Engineer"
+    ],
+    "projects": [
+      {
+        "name": "ChurnPredict",
+        "description": "Real-time fraud detection using GNNs, 10ms latency",
+        "tech_stack": [
+          "Docker",
+          "FastAPI"
+        ]
+      }
+    ]
+  },
+  {
+    "candidate_id": "C026",
+    "name": "Ayesha Khan",
+    "current_title": "Data Scientist",
+    "years_experience": 10,
+    "seniority_tier": "staff",
+    "skills": [
+      "Python",
+      "Deep Learning",
+      "PyTorch",
+      "MLOps",
+      "Machine Learning",
+      "Airflow",
+      "Power BI",
+      "Pandas",
+      "ETL",
+      "CI/CD",
+      "RAG",
+      "Graph Neural Networks",
+      "Leadership"
+    ],
+    "education": {
+      "degree": "B.Tech",
+      "field": "Data Science",
+      "institution": "IIIT Hyderabad"
+    },
+    "companies": [
+      "InMobi",
+      "Amazon",
+      "Freshworks",
+      "PolicyBazaar"
+    ],
+    "career_progression": "Steady growth with increasing scope",
+    "achievements": [
+      "Led team of 6 to build fraud detection system reducing costs by 33%",
+      "Published research at KDD",
+      "Built ML platform serving 20M+ users"
+    ],
+    "platform_activity": {
+      "github_repos": 30,
+      "github_stars": 4627,
+      "kaggle_rank": "Master",
+      "linkedin_connections": 200,
+      "blog_posts": 2,
+      "open_source_contributions": false
+    },
+    "certifications": [
+      "AWS Certified ML Specialty"
+    ],
+    "projects": [
+      {
+        "name": "TextRank",
+        "description": "Transformer-based document summarization on AWS Lambda",
+        "tech_stack": [
+          "GCP",
+          "PyTorch",
+          "Docker"
+        ]
+      }
+    ]
+  },
+  {
+    "candidate_id": "C027",
+    "name": "Varun Malhotra",
+    "current_title": "ML Engineer",
+    "years_experience": 8,
+    "seniority_tier": "senior",
+    "skills": [
+      "Machine Learning",
+      "MLOps",
+      "NLP",
+      "TensorFlow",
+      "LightGBM",
+      "XGBoost",
+      "Airflow",
+      "ETL",
+      "REST APIs",
+      "Linux",
+      "Kubernetes",
+      "FastAPI",
+      "RAG",
+      "Causal ML",
+      "Stakeholder communication",
+      "Leadership"
+    ],
+    "education": {
+      "degree": "Ph.D.",
+      "field": "Computer Science",
+      "institution": "Anna University"
+    },
+    "companies": [
+      "InMobi",
+      "Amazon",
+      "Dream11"
+    ],
+    "career_progression": "Steady growth with increasing scope",
+    "achievements": [
+      "Led team of 8 to build fraud detection system reducing costs by 12%",
+      "Published research at ICLR",
+      "Built ML platform serving 7M+ users",
+      "Top-3% Kaggle competition"
+    ],
+    "platform_activity": {
+      "github_repos": 24,
+      "github_stars": 237,
+      "kaggle_rank": "Expert",
+      "linkedin_connections": 1839,
+      "blog_posts": 13,
+      "open_source_contributions": true
+    },
+    "certifications": [
+      "Azure AI Engineer",
+      "TensorFlow Developer Certificate"
+    ],
+    "projects": [
+      {
+        "name": "ChurnPredict",
+        "description": "Real-time fraud detection using GNNs, 10ms latency",
+        "tech_stack": [
+          "PyTorch",
+          "AWS"
+        ]
+      },
+      {
+        "name": "FraudShield",
+        "description": "End-to-end ML pipeline for churn prediction with 92% AUC",
+        "tech_stack": [
+          "GCP",
+          "Docker",
+          "Python"
+        ]
+      }
+    ]
+  },
+  {
+    "candidate_id": "C028",
+    "name": "Deepika Nair",
+    "current_title": "Principal Data Scientist",
+    "years_experience": 13,
+    "seniority_tier": "staff",
+    "skills": [
+      "Computer Vision",
+      "TensorFlow",
+      "XGBoost",
+      "Python",
+      "PyTorch",
+      "Hadoop",
+      "SQL",
+      "NumPy",
+      "dbt",
+      "FastAPI",
+      "Linux",
+      "Docker",
+      "LLM fine-tuning",
+      "Cross-functional collaboration",
+      "Stakeholder communication"
+    ],
+    "education": {
+      "degree": "M.S.",
+      "field": "Mathematics",
+      "institution": "IIT Delhi"
+    },
+    "companies": [
+      "Microsoft"
+    ],
+    "career_progression": "Steady growth with increasing scope",
+    "achievements": [
+      "Led team of 2 to build recommendation engine reducing costs by 22%",
+      "Published research at ICLR",
+      "Built ML platform serving 30M+ users"
+    ],
+    "platform_activity": {
+      "github_repos": 12,
+      "github_stars": 6570,
+      "kaggle_rank": "Master",
+      "linkedin_connections": 1595,
+      "blog_posts": 1,
+      "open_source_contributions": true
+    },
+    "certifications": [
+      "Coursera Deep Learning Specialization",
+      "Databricks Certified Associate"
+    ],
+    "projects": [
+      {
+        "name": "RecoEngine",
+        "description": "Multi-modal recommendation system",
+        "tech_stack": [
+          "Docker",
+          "FastAPI",
+          "Python"
+        ]
+      },
+      {
+        "name": "TextRank",
+        "description": "Multi-modal recommendation system",
+        "tech_stack": [
+          "Docker",
+          "GCP"
+        ]
+      }
+    ]
+  },
+  {
+    "candidate_id": "C029",
+    "name": "Akash Yadav",
+    "current_title": "Staff ML Engineer",
+    "years_experience": 8,
+    "seniority_tier": "senior",
+    "skills": [
+      "Python",
+      "TensorFlow",
+      "XGBoost",
+      "MLOps",
+      "LightGBM",
+      "Hadoop",
+      "Spark",
+      "Azure",
+      "Linux",
+      "Transformer architectures",
+      "Causal ML",
+      "Leadership",
+      "Stakeholder communication"
+    ],
+    "education": {
+      "degree": "B.Tech",
+      "field": "Data Science",
+      "institution": "IIT Bombay"
+    },
+    "companies": [
+      "Wipro",
+      "Paytm",
+      "Nykaa",
+      "Dream11"
+    ],
+    "career_progression": "Steady growth with increasing scope",
+    "achievements": [
+      "Led team of 6 to build recommendation engine reducing costs by 26%",
+      "Published research at KDD",
+      "Built ML platform serving 43M+ users",
+      "Top-1% Kaggle competition"
+    ],
+    "platform_activity": {
+      "github_repos": 38,
+      "github_stars": 364,
+      "kaggle_rank": null,
+      "linkedin_connections": 878,
+      "blog_posts": 13,
+      "open_source_contributions": false
+    },
+    "certifications": [],
+    "projects": [
+      {
+        "name": "ChurnPredict",
+        "description": "Transformer-based document summarization on AWS Lambda",
+        "tech_stack": [
+          "GCP",
+          "AWS"
+        ]
+      },
+      {
+        "name": "TextRank",
+        "description": "End-to-end ML pipeline for churn prediction with 92% AUC",
+        "tech_stack": [
+          "Python",
+          "FastAPI",
+          "AWS"
+        ]
+      }
+    ]
+  },
+  {
+    "candidate_id": "C030",
+    "name": "Kavya Reddy",
+    "current_title": "Senior Data Scientist",
+    "years_experience": 10,
+    "seniority_tier": "staff",
+    "skills": [
+      "NLP",
+      "Machine Learning",
+      "XGBoost",
+      "PyTorch",
+      "Scikit-learn",
+      "Deep Learning",
+      "ETL",
+      "NumPy",
+      "Git",
+      "Transformer architectures",
+      "Graph Neural Networks",
+      "LLM fine-tuning",
+      "Agile/Scrum",
+      "Stakeholder communication"
+    ],
+    "education": {
+      "degree": "M.Tech",
+      "field": "Data Science",
+      "institution": "VIT"
+    },
+    "companies": [
+      "InMobi",
+      "Nykaa",
+      "Meesho",
+      "Swiggy"
+    ],
+    "career_progression": "Steady growth with increasing scope",
+    "achievements": [
+      "Led team of 3 to build NLP pipeline reducing costs by 16%",
+      "Published research at ICML",
+      "Built ML platform serving 39M+ users"
+    ],
+    "platform_activity": {
+      "github_repos": 22,
+      "github_stars": 2435,
+      "kaggle_rank": "Master",
+      "linkedin_connections": 1819,
+      "blog_posts": 10,
+      "open_source_contributions": true
+    },
+    "certifications": [
+      "AWS Certified ML Specialty",
+      "Coursera Deep Learning Specialization",
+      "Databricks Certified Associate"
+    ],
+    "projects": [
+      {
+        "name": "TextRank",
+        "description": "Transformer-based document summarization on AWS Lambda",
+        "tech_stack": [
+          "Python",
+          "Docker",
+          "PyTorch",
+          "FastAPI"
+        ]
+      },
+      {
+        "name": "RecoEngine",
+        "description": "Multi-modal recommendation system",
+        "tech_stack": [
+          "Python",
+          "Docker"
+        ]
+      },
+      {
+        "name": "TextRank",
+        "description": "End-to-end ML pipeline for churn prediction with 92% AUC",
+        "tech_stack": [
+          "Python",
+          "GCP",
+          "AWS",
+          "FastAPI"
+        ]
+      }
+    ]
+  },
+  {
+    "candidate_id": "C031",
+    "name": "Manish Bhatt",
+    "current_title": "ML Engineer",
+    "years_experience": 10,
+    "seniority_tier": "staff",
+    "skills": [
+      "LightGBM",
+      "Computer Vision",
+      "TensorFlow",
+      "Tableau",
+      "dbt",
+      "NumPy",
+      "CI/CD",
+      "RAG",
+      "Mentorship"
+    ],
+    "education": {
+      "degree": "M.S.",
+      "field": "Mathematics",
+      "institution": "BITS Pilani"
+    },
+    "companies": [
+      "Dream11",
+      "OYO",
+      "Paytm",
+      "InMobi"
+    ],
+    "career_progression": "Steady growth with increasing scope",
+    "achievements": [
+      "Led team of 2 to build recommendation engine reducing costs by 32%",
+      "Published research at ICLR",
+      "Built ML platform serving 29M+ users"
+    ],
+    "platform_activity": {
+      "github_repos": 40,
+      "github_stars": 5793,
+      "kaggle_rank": "Master",
+      "linkedin_connections": 157,
+      "blog_posts": 10,
+      "open_source_contributions": true
+    },
+    "certifications": [
+      "AWS Certified ML Specialty",
+      "Azure AI Engineer"
+    ],
+    "projects": [
+      {
+        "name": "RecoEngine",
+        "description": "Transformer-based document summarization on AWS Lambda",
+        "tech_stack": [
+          "PyTorch",
+          "GCP",
+          "FastAPI"
+        ]
+      },
+      {
+        "name": "TextRank",
+        "description": "End-to-end ML pipeline for churn prediction with 92% AUC",
+        "tech_stack": [
+          "PyTorch",
+          "FastAPI",
+          "Docker",
+          "GCP"
+        ]
+      },
+      {
+        "name": "RecoEngine",
+        "description": "Real-time fraud detection using GNNs, 10ms latency",
+        "tech_stack": [
+          "PyTorch",
+          "Python",
+          "Docker",
+          "AWS"
+        ]
+      }
+    ]
+  },
+  {
+    "candidate_id": "C032",
+    "name": "Shruti Banerjee",
+    "current_title": "Data Scientist",
+    "years_experience": 7,
+    "seniority_tier": "senior",
+    "skills": [
+      "Deep Learning",
+      "NLP",
+      "Machine Learning",
+      "XGBoost",
+      "PyTorch",
+      "SQL",
+      "ETL",
+      "Hadoop",
+      "GCP",
+      "FastAPI",
+      "LLM fine-tuning",
+      "Causal ML",
+      "Stakeholder communication"
+    ],
+    "education": {
+      "degree": "M.S.",
+      "field": "Electronics Engineering",
+      "institution": "IIT Madras"
+    },
+    "companies": [
+      "Microsoft",
+      "Google",
+      "PolicyBazaar",
+      "OYO"
+    ],
+    "career_progression": "Steady growth with increasing scope",
+    "achievements": [
+      "Led team of 8 to build fraud detection system reducing costs by 26%",
+      "Published research at KDD",
+      "Top-5% Kaggle competition"
+    ],
+    "platform_activity": {
+      "github_repos": 41,
+      "github_stars": 258,
+      "kaggle_rank": "Grandmaster",
+      "linkedin_connections": 1706,
+      "blog_posts": 5,
+      "open_source_contributions": false
+    },
+    "certifications": [],
+    "projects": [
+      {
+        "name": "TextRank",
+        "description": "Real-time fraud detection using GNNs, 10ms latency",
+        "tech_stack": [
+          "GCP",
+          "Docker",
+          "AWS"
+        ]
+      },
+      {
+        "name": "FraudShield",
+        "description": "Real-time fraud detection using GNNs, 10ms latency",
+        "tech_stack": [
+          "AWS",
+          "FastAPI",
+          "Docker"
+        ]
+      }
+    ]
+  },
+  {
+    "candidate_id": "C033",
+    "name": "Parth Shah",
+    "current_title": "Data Scientist",
+    "years_experience": 11,
+    "seniority_tier": "staff",
+    "skills": [
+      "LightGBM",
+      "PyTorch",
+      "XGBoost",
+      "NLP",
+      "Machine Learning",
+      "MLOps",
+      "NumPy",
+      "Hadoop",
+      "SQL",
+      "ETL",
+      "FastAPI",
+      "Git",
+      "Kubernetes",
+      "Terraform",
+      "Transformer architectures",
+      "LLM fine-tuning",
+      "Leadership",
+      "Stakeholder communication"
+    ],
+    "education": {
+      "degree": "B.E.",
+      "field": "Electronics Engineering",
+      "institution": "IISc Bangalore"
+    },
+    "companies": [
+      "PhonePe",
+      "Wipro"
+    ],
+    "career_progression": "Steady growth with increasing scope",
+    "achievements": [
+      "Led team of 2 to build recommendation engine reducing costs by 36%",
+      "Published research at ICLR",
+      "Built ML platform serving 23M+ users",
+      "Top-4% Kaggle competition"
+    ],
+    "platform_activity": {
+      "github_repos": 25,
+      "github_stars": 7307,
+      "kaggle_rank": "Grandmaster",
+      "linkedin_connections": 509,
+      "blog_posts": 0,
+      "open_source_contributions": false
+    },
+    "certifications": [],
+    "projects": [
+      {
+        "name": "TextRank",
+        "description": "Real-time fraud detection using GNNs, 10ms latency",
+        "tech_stack": [
+          "Python",
+          "Docker"
+        ]
+      },
+      {
+        "name": "RecoEngine",
+        "description": "Real-time fraud detection using GNNs, 10ms latency",
+        "tech_stack": [
+          "AWS",
+          "PyTorch",
+          "Python",
+          "GCP"
+        ]
+      },
+      {
+        "name": "ChurnPredict",
+        "description": "Transformer-based document summarization on AWS Lambda",
+        "tech_stack": [
+          "FastAPI",
+          "GCP"
+        ]
+      }
+    ]
+  },
+  {
+    "candidate_id": "C034",
+    "name": "Anjali Mishra",
+    "current_title": "Staff ML Engineer",
+    "years_experience": 12,
+    "seniority_tier": "staff",
+    "skills": [
+      "Machine Learning",
+      "PyTorch",
+      "TensorFlow",
+      "Computer Vision",
+      "Python",
+      "XGBoost",
+      "Airflow",
+      "dbt",
+      "Kubernetes",
+      "Graph Neural Networks",
+      "Causal ML",
+      "Mentorship"
+    ],
+    "education": {
+      "degree": "M.Tech",
+      "field": "Computer Science",
+      "institution": "Anna University"
+    },
+    "companies": [
+      "Wipro",
+      "Zoho",
+      "MakeMyTrip"
+    ],
+    "career_progression": "Steady growth with increasing scope",
+    "achievements": [
+      "Led team of 7 to build recommendation engine reducing costs by 19%",
+      "Published research at ICLR",
+      "Built ML platform serving 1M+ users",
+      "Top-2% Kaggle competition"
+    ],
+    "platform_activity": {
+      "github_repos": 34,
+      "github_stars": 5210,
+      "kaggle_rank": "Master",
+      "linkedin_connections": 1660,
+      "blog_posts": 0,
+      "open_source_contributions": false
+    },
+    "certifications": [
+      "AWS Certified ML Specialty",
+      "Databricks Certified Associate",
+      "Coursera Deep Learning Specialization"
+    ],
+    "projects": [
+      {
+        "name": "TextRank",
+        "description": "End-to-end ML pipeline for churn prediction with 92% AUC",
+        "tech_stack": [
+          "Python",
+          "Docker",
+          "FastAPI"
+        ]
+      },
+      {
+        "name": "ChurnPredict",
+        "description": "Transformer-based document summarization on AWS Lambda",
+        "tech_stack": [
+          "Python",
+          "Docker"
+        ]
+      }
+    ]
+  },
+  {
+    "candidate_id": "C035",
+    "name": "Rohit Kulkarni",
+    "current_title": "Data Scientist",
+    "years_experience": 9,
+    "seniority_tier": "senior",
+    "skills": [
+      "MLOps",
+      "Deep Learning",
+      "LightGBM",
+      "NLP",
+      "Scikit-learn",
+      "NumPy",
+      "Pandas",
+      "Docker",
+      "Azure",
+      "GCP",
+      "Linux",
+      "Transformer architectures",
+      "Agile/Scrum",
+      "Leadership"
+    ],
+    "education": {
+      "degree": "M.S.",
+      "field": "Mathematics",
+      "institution": "IIT Delhi"
+    },
+    "companies": [
+      "Dream11",
+      "PhonePe",
+      "Lenskart"
+    ],
+    "career_progression": "Steady growth with increasing scope",
+    "achievements": [
+      "Led team of 4 to build fraud detection system reducing costs by 34%",
+      "Published research at ICML",
+      "Built ML platform serving 19M+ users"
+    ],
+    "platform_activity": {
+      "github_repos": 30,
+      "github_stars": 1769,
+      "kaggle_rank": null,
+      "linkedin_connections": 1882,
+      "blog_posts": 12,
+      "open_source_contributions": false
+    },
+    "certifications": [
+      "Coursera Deep Learning Specialization"
+    ],
+    "projects": [
+      {
+        "name": "RecoEngine",
+        "description": "Transformer-based document summarization on AWS Lambda",
+        "tech_stack": [
+          "Docker",
+          "Python",
+          "AWS",
+          "GCP"
+        ]
+      },
+      {
+        "name": "RecoEngine",
+        "description": "Real-time fraud detection using GNNs, 10ms latency",
+        "tech_stack": [
+          "Docker",
+          "PyTorch",
+          "Python",
+          "AWS"
+        ]
+      },
+      {
+        "name": "TextRank",
+        "description": "Transformer-based document summarization on AWS Lambda",
+        "tech_stack": [
+          "AWS",
+          "GCP",
+          "PyTorch"
+        ]
+      }
+    ]
+  },
+  {
+    "candidate_id": "C036",
+    "name": "Sonal Choudhary",
+    "current_title": "Senior ML Engineer",
+    "years_experience": 3,
+    "seniority_tier": "mid",
+    "skills": [
+      "Scikit-learn",
+      "LightGBM",
+      "Python",
+      "MLOps",
+      "PyTorch",
+      "TensorFlow",
+      "SQL",
+      "Pandas",
+      "Airflow",
+      "Git",
+      "AWS",
+      "Docker",
+      "Mentorship"
+    ],
+    "education": {
+      "degree": "M.S.",
+      "field": "Mathematics",
+      "institution": "IIIT Hyderabad"
+    },
+    "companies": [
+      "Swiggy"
+    ],
+    "career_progression": "Early career with solid fundamentals",
+    "achievements": [],
+    "platform_activity": {
+      "github_repos": 11,
+      "github_stars": 244,
+      "kaggle_rank": null,
+      "linkedin_connections": 1440,
+      "blog_posts": 14,
+      "open_source_contributions": false
+    },
+    "certifications": [
+      "Coursera Deep Learning Specialization",
+      "AWS Certified ML Specialty"
+    ],
+    "projects": [
+      {
+        "name": "FraudShield",
+        "description": "Transformer-based document summarization on AWS Lambda",
+        "tech_stack": [
+          "Docker",
+          "PyTorch",
+          "FastAPI"
+        ]
+      },
+      {
+        "name": "ChurnPredict",
+        "description": "End-to-end ML pipeline for churn prediction with 92% AUC",
+        "tech_stack": [
+          "FastAPI",
+          "AWS",
+          "GCP",
+          "Docker"
+        ]
+      },
+      {
+        "name": "ChurnPredict",
+        "description": "Transformer-based document summarization on AWS Lambda",
+        "tech_stack": [
+          "PyTorch",
+          "AWS",
+          "FastAPI"
+        ]
+      }
+    ]
+  },
+  {
+    "candidate_id": "C037",
+    "name": "Arnav Sen",
+    "current_title": "Research Scientist",
+    "years_experience": 10,
+    "seniority_tier": "staff",
+    "skills": [
+      "LightGBM",
+      "TensorFlow",
+      "Machine Learning",
+      "Deep Learning",
+      "XGBoost",
+      "dbt",
+      "NumPy",
+      "Kubernetes",
+      "FastAPI",
+      "Terraform",
+      "Linux",
+      "Graph Neural Networks",
+      "RAG",
+      "Causal ML",
+      "Stakeholder communication"
+    ],
+    "education": {
+      "degree": "B.Tech",
+      "field": "Mathematics",
+      "institution": "Anna University"
+    },
+    "companies": [
+      "Zerodha",
+      "MakeMyTrip",
+      "Microsoft"
+    ],
+    "career_progression": "Steady growth with increasing scope",
+    "achievements": [
+      "Led team of 6 to build recommendation engine reducing costs by 13%",
+      "Published research at ICML",
+      "Built ML platform serving 9M+ users"
+    ],
+    "platform_activity": {
+      "github_repos": 41,
+      "github_stars": 7001,
+      "kaggle_rank": "Grandmaster",
+      "linkedin_connections": 1860,
+      "blog_posts": 2,
+      "open_source_contributions": true
+    },
+    "certifications": [
+      "Coursera Deep Learning Specialization",
+      "Databricks Certified Associate"
+    ],
+    "projects": [
+      {
+        "name": "RecoEngine",
+        "description": "Multi-modal recommendation system",
+        "tech_stack": [
+          "GCP",
+          "Python",
+          "FastAPI"
+        ]
+      },
+      {
+        "name": "TextRank",
+        "description": "End-to-end ML pipeline for churn prediction with 92% AUC",
+        "tech_stack": [
+          "AWS",
+          "GCP",
+          "Docker"
+        ]
+      },
+      {
+        "name": "FraudShield",
+        "description": "Real-time fraud detection using GNNs, 10ms latency",
+        "tech_stack": [
+          "AWS",
+          "GCP"
+        ]
+      }
+    ]
+  },
+  {
+    "candidate_id": "C038",
+    "name": "Preeti Dubey",
+    "current_title": "ML Engineer",
+    "years_experience": 14,
+    "seniority_tier": "staff",
+    "skills": [
+      "Machine Learning",
+      "NLP",
+      "Deep Learning",
+      "NumPy",
+      "Tableau",
+      "ETL",
+      "FastAPI",
+      "Git",
+      "Transformer architectures",
+      "RAG",
+      "Mentorship"
+    ],
+    "education": {
+      "degree": "Ph.D.",
+      "field": "Electronics Engineering",
+      "institution": "IIT Madras"
+    },
+    "companies": [
+      "InMobi",
+      "Swiggy"
+    ],
+    "career_progression": "Steady growth with increasing scope",
+    "achievements": [
+      "Led team of 7 to build NLP pipeline reducing costs by 29%",
+      "Published research at KDD",
+      "Built ML platform serving 6M+ users"
+    ],
+    "platform_activity": {
+      "github_repos": 48,
+      "github_stars": 2748,
+      "kaggle_rank": "Master",
+      "linkedin_connections": 1897,
+      "blog_posts": 10,
+      "open_source_contributions": true
+    },
+    "certifications": [],
+    "projects": [
+      {
+        "name": "ChurnPredict",
+        "description": "Transformer-based document summarization on AWS Lambda",
+        "tech_stack": [
+          "FastAPI",
+          "GCP",
+          "AWS",
+          "Docker"
+        ]
+      }
+    ]
+  },
+  {
+    "candidate_id": "C039",
+    "name": "Vivek Goyal",
+    "current_title": "Staff ML Engineer",
+    "years_experience": 11,
+    "seniority_tier": "staff",
+    "skills": [
+      "LightGBM",
+      "NLP",
+      "PyTorch",
+      "Hadoop",
+      "dbt",
+      "Spark",
+      "Airflow",
+      "Azure",
+      "CI/CD",
+      "Kubernetes",
+      "Docker",
+      "RLHF",
+      "Leadership",
+      "Mentorship"
+    ],
+    "education": {
+      "degree": "M.Tech",
+      "field": "Mathematics",
+      "institution": "Anna University"
+    },
+    "companies": [
+      "Paytm"
+    ],
+    "career_progression": "Steady growth with increasing scope",
+    "achievements": [
+      "Led team of 6 to build recommendation engine reducing costs by 20%",
+      "Published research at EMNLP",
+      "Built ML platform serving 47M+ users",
+      "Top-3% Kaggle competition"
+    ],
+    "platform_activity": {
+      "github_repos": 17,
+      "github_stars": 2171,
+      "kaggle_rank": "Grandmaster",
+      "linkedin_connections": 1005,
+      "blog_posts": 3,
+      "open_source_contributions": false
+    },
+    "certifications": [
+      "Google Professional ML Engineer",
+      "Stanford NLP (Coursera)",
+      "AWS Certified ML Specialty"
+    ],
+    "projects": [
+      {
+        "name": "TextRank",
+        "description": "Multi-modal recommendation system",
+        "tech_stack": [
+          "AWS",
+          "FastAPI",
+          "GCP",
+          "PyTorch"
+        ]
+      }
+    ]
+  },
+  {
+    "candidate_id": "C040",
+    "name": "Ishita Bose",
+    "current_title": "Principal Data Scientist",
+    "years_experience": 10,
+    "seniority_tier": "staff",
+    "skills": [
+      "TensorFlow",
+      "Deep Learning",
+      "LightGBM",
+      "NLP",
+      "MLOps",
+      "dbt",
+      "SQL",
+      "Pandas",
+      "Git",
+      "CI/CD",
+      "GCP",
+      "Linux",
+      "RAG",
+      "Transformer architectures",
+      "Graph Neural Networks",
+      "Leadership",
+      "Mentorship"
+    ],
+    "education": {
+      "degree": "B.Tech",
+      "field": "Data Science",
+      "institution": "IIT Bombay"
+    },
+    "companies": [
+      "CRED",
+      "MakeMyTrip"
+    ],
+    "career_progression": "Steady growth with increasing scope",
+    "achievements": [
+      "Led team of 8 to build fraud detection system reducing costs by 23%",
+      "Published research at ICML",
+      "Built ML platform serving 17M+ users",
+      "Top-4% Kaggle competition"
+    ],
+    "platform_activity": {
+      "github_repos": 20,
+      "github_stars": 2840,
+      "kaggle_rank": "Master",
+      "linkedin_connections": 200,
+      "blog_posts": 12,
+      "open_source_contributions": false
+    },
+    "certifications": [
+      "Stanford NLP (Coursera)",
+      "Azure AI Engineer"
+    ],
+    "projects": [
+      {
+        "name": "TimeSeer",
+        "description": "End-to-end ML pipeline for churn prediction with 92% AUC",
+        "tech_stack": [
+          "Python",
+          "AWS"
+        ]
+      },
+      {
+        "name": "TextRank",
+        "description": "Transformer-based document summarization on AWS Lambda",
+        "tech_stack": [
+          "Docker",
+          "FastAPI",
+          "GCP",
+          "PyTorch"
+        ]
+      },
+      {
+        "name": "TimeSeer",
+        "description": "Multi-modal recommendation system",
+        "tech_stack": [
+          "Python",
+          "PyTorch",
+          "GCP",
+          "AWS"
+        ]
+      }
+    ]
+  },
+  {
+    "candidate_id": "C041",
+    "name": "Chirag Kapoor",
+    "current_title": "Senior ML Engineer",
+    "years_experience": 12,
+    "seniority_tier": "staff",
+    "skills": [
+      "LightGBM",
+      "NLP",
+      "MLOps",
+      "Deep Learning",
+      "PyTorch",
+      "NumPy",
+      "ETL",
+      "Power BI",
+      "Pandas",
+      "Terraform",
+      "Azure",
+      "FastAPI",
+      "CI/CD",
+      "Graph Neural Networks",
+      "RAG",
+      "RLHF",
+      "Agile/Scrum"
+    ],
+    "education": {
+      "degree": "B.Tech",
+      "field": "Electronics Engineering",
+      "institution": "VIT"
+    },
+    "companies": [
+      "Zoho",
+      "Meesho"
+    ],
+    "career_progression": "Steady growth with increasing scope",
+    "achievements": [
+      "Led team of 5 to build NLP pipeline reducing costs by 35%",
+      "Published research at NeurIPS",
+      "Built ML platform serving 39M+ users"
+    ],
+    "platform_activity": {
+      "github_repos": 48,
+      "github_stars": 3213,
+      "kaggle_rank": "Master",
+      "linkedin_connections": 1319,
+      "blog_posts": 12,
+      "open_source_contributions": true
+    },
+    "certifications": [
+      "AWS Certified ML Specialty"
+    ],
+    "projects": [
+      {
+        "name": "ChurnPredict",
+        "description": "Real-time fraud detection using GNNs, 10ms latency",
+        "tech_stack": [
+          "AWS",
+          "Docker"
+        ]
+      },
+      {
+        "name": "RecoEngine",
+        "description": "Real-time fraud detection using GNNs, 10ms latency",
+        "tech_stack": [
+          "PyTorch",
+          "FastAPI",
+          "AWS"
+        ]
+      },
+      {
+        "name": "TimeSeer",
+        "description": "Multi-modal recommendation system",
+        "tech_stack": [
+          "PyTorch",
+          "Python",
+          "FastAPI",
+          "Docker"
+        ]
+      }
+    ]
+  },
+  {
+    "candidate_id": "C042",
+    "name": "Namrata Jain",
+    "current_title": "Senior ML Engineer",
+    "years_experience": 4,
+    "seniority_tier": "mid",
+    "skills": [
+      "MLOps",
+      "LightGBM",
+      "NLP",
+      "XGBoost",
+      "Deep Learning",
+      "dbt",
+      "Power BI",
+      "Git",
+      "FastAPI",
+      "Azure",
+      "Stakeholder communication",
+      "Mentorship"
+    ],
+    "education": {
+      "degree": "B.E.",
+      "field": "Mathematics",
+      "institution": "VIT"
+    },
+    "companies": [
+      "MakeMyTrip",
+      "Lenskart"
+    ],
+    "career_progression": "Early career with solid fundamentals",
+    "achievements": [
+      "Led team of 3 to build NLP pipeline reducing costs by 34%"
+    ],
+    "platform_activity": {
+      "github_repos": 19,
+      "github_stars": 162,
+      "kaggle_rank": "Master",
+      "linkedin_connections": 639,
+      "blog_posts": 3,
+      "open_source_contributions": false
+    },
+    "certifications": [
+      "Stanford NLP (Coursera)",
+      "TensorFlow Developer Certificate",
+      "Google Professional ML Engineer"
+    ],
+    "projects": [
+      {
+        "name": "ChurnPredict",
+        "description": "Transformer-based document summarization on AWS Lambda",
+        "tech_stack": [
+          "Python",
+          "Docker",
+          "AWS",
+          "GCP"
+        ]
+      },
+      {
+        "name": "TextRank",
+        "description": "Multi-modal recommendation system",
+        "tech_stack": [
+          "FastAPI",
+          "GCP"
+        ]
+      }
+    ]
+  },
+  {
+    "candidate_id": "C043",
+    "name": "Lokesh Pandey",
+    "current_title": "Research Scientist",
+    "years_experience": 5,
+    "seniority_tier": "mid",
+    "skills": [
+      "Deep Learning",
+      "Machine Learning",
+      "TensorFlow",
+      "NLP",
+      "Python",
+      "Power BI",
+      "Spark",
+      "Tableau",
+      "SQL",
+      "REST APIs",
+      "Leadership",
+      "Cross-functional collaboration"
+    ],
+    "education": {
+      "degree": "M.Tech",
+      "field": "Mathematics",
+      "institution": "IISc Bangalore"
+    },
+    "companies": [
+      "Meesho",
+      "TCS"
+    ],
+    "career_progression": "Early career with solid fundamentals",
+    "achievements": [
+      "Led team of 6 to build recommendation engine reducing costs by 23%",
+      "Top-4% Kaggle competition"
+    ],
+    "platform_activity": {
+      "github_repos": 7,
+      "github_stars": 90,
+      "kaggle_rank": null,
+      "linkedin_connections": 1385,
+      "blog_posts": 7,
+      "open_source_contributions": true
+    },
+    "certifications": [
+      "Coursera Deep Learning Specialization"
+    ],
+    "projects": [
+      {
+        "name": "ChurnPredict",
+        "description": "Multi-modal recommendation system",
+        "tech_stack": [
+          "FastAPI",
+          "Docker",
+          "Python"
+        ]
+      }
+    ]
+  },
+  {
+    "candidate_id": "C044",
+    "name": "Rekha Mitra",
+    "current_title": "ML Engineer",
+    "years_experience": 1,
+    "seniority_tier": "junior",
+    "skills": [
+      "Computer Vision",
+      "MLOps",
+      "Machine Learning",
+      "Scikit-learn",
+      "Deep Learning",
+      "Power BI",
+      "Tableau",
+      "dbt",
+      "Git",
+      "CI/CD",
+      "Stakeholder communication",
+      "Cross-functional collaboration"
+    ],
+    "education": {
+      "degree": "B.Tech",
+      "field": "Mathematics",
+      "institution": "BITS Pilani"
+    },
+    "companies": [
+      "Google"
+    ],
+    "career_progression": "Early career with solid fundamentals",
+    "achievements": [
+      "Top-3% Kaggle competition"
+    ],
+    "platform_activity": {
+      "github_repos": 41,
+      "github_stars": 21,
+      "kaggle_rank": null,
+      "linkedin_connections": 1803,
+      "blog_posts": 12,
+      "open_source_contributions": false
+    },
+    "certifications": [
+      "AWS Certified ML Specialty",
+      "Coursera Deep Learning Specialization"
+    ],
+    "projects": [
+      {
+        "name": "ChurnPredict",
+        "description": "Real-time fraud detection using GNNs, 10ms latency",
+        "tech_stack": [
+          "AWS",
+          "Docker"
+        ]
+      },
+      {
+        "name": "FraudShield",
+        "description": "End-to-end ML pipeline for churn prediction with 92% AUC",
+        "tech_stack": [
+          "AWS",
+          "FastAPI",
+          "PyTorch"
+        ]
+      },
+      {
+        "name": "TextRank",
+        "description": "Transformer-based document summarization on AWS Lambda",
+        "tech_stack": [
+          "GCP",
+          "PyTorch",
+          "Python"
+        ]
+      }
+    ]
+  },
+  {
+    "candidate_id": "C045",
+    "name": "Pranav Hegde",
+    "current_title": "Staff ML Engineer",
+    "years_experience": 5,
+    "seniority_tier": "mid",
+    "skills": [
+      "TensorFlow",
+      "Python",
+      "Machine Learning",
+      "LightGBM",
+      "Deep Learning",
+      "Airflow",
+      "Power BI",
+      "Kubernetes",
+      "Azure",
+      "FastAPI",
+      "Stakeholder communication"
+    ],
+    "education": {
+      "degree": "Ph.D.",
+      "field": "Data Science",
+      "institution": "Anna University"
+    },
+    "companies": [
+      "Flipkart",
+      "OYO",
+      "Ola"
+    ],
+    "career_progression": "Early career with solid fundamentals",
+    "achievements": [
+      "Led team of 3 to build forecasting platform reducing costs by 33%",
+      "Top-3% Kaggle competition"
+    ],
+    "platform_activity": {
+      "github_repos": 45,
+      "github_stars": 88,
+      "kaggle_rank": "Grandmaster",
+      "linkedin_connections": 1595,
+      "blog_posts": 2,
+      "open_source_contributions": false
+    },
+    "certifications": [
+      "AWS Certified ML Specialty",
+      "Azure AI Engineer"
+    ],
+    "projects": [
+      {
+        "name": "ChurnPredict",
+        "description": "Real-time fraud detection using GNNs, 10ms latency",
+        "tech_stack": [
+          "GCP",
+          "FastAPI",
+          "PyTorch",
+          "AWS"
+        ]
+      }
+    ]
+  },
+  {
+    "candidate_id": "C046",
+    "name": "Sunita Rawat",
+    "current_title": "Research Scientist",
+    "years_experience": 14,
+    "seniority_tier": "staff",
+    "skills": [
+      "Machine Learning",
+      "TensorFlow",
+      "LightGBM",
+      "MLOps",
+      "PyTorch",
+      "Computer Vision",
+      "dbt",
+      "NumPy",
+      "CI/CD",
+      "Terraform",
+      "Docker",
+      "Linux",
+      "RAG",
+      "Transformer architectures",
+      "RLHF",
+      "Cross-functional collaboration",
+      "Stakeholder communication"
+    ],
+    "education": {
+      "degree": "B.Tech",
+      "field": "Mathematics",
+      "institution": "IIIT Hyderabad"
+    },
+    "companies": [
+      "OYO",
+      "Microsoft"
+    ],
+    "career_progression": "Steady growth with increasing scope",
+    "achievements": [
+      "Led team of 2 to build forecasting platform reducing costs by 21%",
+      "Published research at NeurIPS",
+      "Built ML platform serving 35M+ users",
+      "Top-1% Kaggle competition"
+    ],
+    "platform_activity": {
+      "github_repos": 43,
+      "github_stars": 5237,
+      "kaggle_rank": "Master",
+      "linkedin_connections": 1543,
+      "blog_posts": 13,
+      "open_source_contributions": false
+    },
+    "certifications": [
+      "Coursera Deep Learning Specialization",
+      "Stanford NLP (Coursera)",
+      "Databricks Certified Associate"
+    ],
+    "projects": [
+      {
+        "name": "TimeSeer",
+        "description": "Real-time fraud detection using GNNs, 10ms latency",
+        "tech_stack": [
+          "Docker",
+          "Python",
+          "FastAPI",
+          "PyTorch"
+        ]
+      }
+    ]
+  },
+  {
+    "candidate_id": "C047",
+    "name": "Deepak Fernandes",
+    "current_title": "Data Scientist",
+    "years_experience": 7,
+    "seniority_tier": "senior",
+    "skills": [
+      "TensorFlow",
+      "Python",
+      "Computer Vision",
+      "PyTorch",
+      "Power BI",
+      "Airflow",
+      "Tableau",
+      "GCP",
+      "CI/CD",
+      "LLM fine-tuning",
+      "RAG",
+      "Cross-functional collaboration"
+    ],
+    "education": {
+      "degree": "B.E.",
+      "field": "Electronics Engineering",
+      "institution": "IIT Bombay"
+    },
+    "companies": [
+      "Lenskart",
+      "TCS"
+    ],
+    "career_progression": "Steady growth with increasing scope",
+    "achievements": [
+      "Led team of 6 to build fraud detection system reducing costs by 17%",
+      "Published research at ICML"
+    ],
+    "platform_activity": {
+      "github_repos": 27,
+      "github_stars": 165,
+      "kaggle_rank": null,
+      "linkedin_connections": 948,
+      "blog_posts": 7,
+      "open_source_contributions": true
+    },
+    "certifications": [],
+    "projects": [
+      {
+        "name": "TimeSeer",
+        "description": "Transformer-based document summarization on AWS Lambda",
+        "tech_stack": [
+          "PyTorch",
+          "GCP"
+        ]
+      }
+    ]
+  },
+  {
+    "candidate_id": "C048",
+    "name": "Madhuri Chatterjee",
+    "current_title": "ML Engineer",
+    "years_experience": 6,
+    "seniority_tier": "senior",
+    "skills": [
+      "TensorFlow",
+      "PyTorch",
+      "Deep Learning",
+      "MLOps",
+      "LightGBM",
+      "Hadoop",
+      "SQL",
+      "NumPy",
+      "Git",
+      "CI/CD",
+      "Docker",
+      "FastAPI",
+      "Causal ML",
+      "RLHF",
+      "RAG",
+      "Leadership",
+      "Stakeholder communication"
+    ],
+    "education": {
+      "degree": "B.E.",
+      "field": "Computer Science",
+      "institution": "Anna University"
+    },
+    "companies": [
+      "Dream11",
+      "MakeMyTrip",
+      "Zoho",
+      "Microsoft"
+    ],
+    "career_progression": "Steady growth with increasing scope",
+    "achievements": [
+      "Led team of 3 to build forecasting platform reducing costs by 17%",
+      "Published research at ICML"
+    ],
+    "platform_activity": {
+      "github_repos": 26,
+      "github_stars": 714,
+      "kaggle_rank": null,
+      "linkedin_connections": 547,
+      "blog_posts": 8,
+      "open_source_contributions": true
+    },
+    "certifications": [
+      "Databricks Certified Associate",
+      "AWS Certified ML Specialty"
+    ],
+    "projects": [
+      {
+        "name": "TextRank",
+        "description": "End-to-end ML pipeline for churn prediction with 92% AUC",
+        "tech_stack": [
+          "PyTorch",
+          "FastAPI",
+          "Python",
+          "GCP"
+        ]
+      },
+      {
+        "name": "RecoEngine",
+        "description": "End-to-end ML pipeline for churn prediction with 92% AUC",
+        "tech_stack": [
+          "FastAPI",
+          "GCP"
+        ]
+      }
+    ]
+  },
+  {
+    "candidate_id": "C049",
+    "name": "Rajesh Srivastava",
+    "current_title": "Principal Data Scientist",
+    "years_experience": 12,
+    "seniority_tier": "staff",
+    "skills": [
+      "LightGBM",
+      "TensorFlow",
+      "Scikit-learn",
+      "PyTorch",
+      "Spark",
+      "Tableau",
+      "CI/CD",
+      "Causal ML",
+      "Leadership"
+    ],
+    "education": {
+      "degree": "M.S.",
+      "field": "Mathematics",
+      "institution": "IISc Bangalore"
+    },
+    "companies": [
+      "Zerodha",
+      "Amazon",
+      "Lenskart",
+      "Freshworks"
+    ],
+    "career_progression": "Steady growth with increasing scope",
+    "achievements": [
+      "Led team of 6 to build NLP pipeline reducing costs by 34%",
+      "Published research at EMNLP",
+      "Built ML platform serving 25M+ users"
+    ],
+    "platform_activity": {
+      "github_repos": 50,
+      "github_stars": 7996,
+      "kaggle_rank": "Master",
+      "linkedin_connections": 1769,
+      "blog_posts": 10,
+      "open_source_contributions": true
+    },
+    "certifications": [
+      "TensorFlow Developer Certificate",
+      "Coursera Deep Learning Specialization"
+    ],
+    "projects": [
+      {
+        "name": "TimeSeer",
+        "description": "Real-time fraud detection using GNNs, 10ms latency",
+        "tech_stack": [
+          "FastAPI",
+          "Python",
+          "Docker",
+          "AWS"
+        ]
+      }
+    ]
+  },
+  {
+    "candidate_id": "C050",
+    "name": "Nidhi Acharya",
+    "current_title": "ML Engineer",
+    "years_experience": 10,
+    "seniority_tier": "staff",
+    "skills": [
+      "PyTorch",
+      "Deep Learning",
+      "TensorFlow",
+      "Scikit-learn",
+      "Machine Learning",
+      "NLP",
+      "Spark",
+      "dbt",
+      "ETL",
+      "NumPy",
+      "Linux",
+      "CI/CD",
+      "Terraform",
+      "AWS",
+      "RAG",
+      "LLM fine-tuning",
+      "Graph Neural Networks",
+      "Stakeholder communication",
+      "Cross-functional collaboration"
+    ],
+    "education": {
+      "degree": "M.Tech",
+      "field": "Computer Science",
+      "institution": "IIT Madras"
+    },
+    "companies": [
+      "Flipkart"
+    ],
+    "career_progression": "Steady growth with increasing scope",
+    "achievements": [
+      "Led team of 8 to build fraud detection system reducing costs by 40%",
+      "Published research at NeurIPS",
+      "Built ML platform serving 49M+ users"
+    ],
+    "platform_activity": {
+      "github_repos": 34,
+      "github_stars": 4792,
+      "kaggle_rank": "Master",
+      "linkedin_connections": 983,
+      "blog_posts": 11,
+      "open_source_contributions": true
+    },
+    "certifications": [
+      "Databricks Certified Associate",
+      "Coursera Deep Learning Specialization",
+      "AWS Certified ML Specialty"
+    ],
+    "projects": [
+      {
+        "name": "TimeSeer",
+        "description": "Multi-modal recommendation system",
+        "tech_stack": [
+          "Python",
+          "GCP"
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,2847 @@
+{
+  "job_description": {
+    "role": "Senior Machine Learning Engineer",
+    "team": "AI Platform",
+    "company": "FinTech Unicorn (Series D)",
+    "summary": "Building next-gen AI platform for real-time credit decisioning, fraud prevention, and personalised recommendations for 15M+ users. Need a Senior ML Engineer who can own end-to-end model development AND productionise models at scale.",
+    "must_have": [
+      "5+ years of industry ML experience",
+      "Strong Python and ML fundamentals",
+      "Experience productionising models (not just research/notebooks)",
+      "Proficiency with SQL and large-scale data pipelines",
+      "Hands-on with at least one major cloud (AWS / GCP / Azure)",
+      "Experience with Docker / Kubernetes for model serving"
+    ],
+    "nice_to_have": [
+      "Experience in fintech, fraud detection, or credit scoring",
+      "Knowledge of GNNs, causal ML",
+      "Open-source contributions or strong GitHub portfolio",
+      "Publications at top ML venues",
+      "Kaggle Master or above"
+    ],
+    "responsibilities": [
+      "Design, train, and deploy ML models",
+      "Build robust MLOps pipelines",
+      "Mentor junior engineers",
+      "Drive model performance and A/B testing",
+      "Own model reliability in production"
+    ]
+  },
+  "ranked_candidates": [
+    {
+      "rank": 1,
+      "candidate_id": "C012",
+      "name": "Meera Krishnan",
+      "current_title": "Staff ML Engineer",
+      "years_experience": 13,
+      "education": "B.E. Electronics Engineering \u2013 IIT Bombay",
+      "top_skills": [
+        "MLOps",
+        "TensorFlow",
+        "PyTorch",
+        "LightGBM",
+        "Python",
+        "Scikit-learn"
+      ],
+      "companies": [
+        "Freshworks",
+        "Infosys",
+        "CRED",
+        "Razorpay"
+      ],
+      "scores": {
+        "semantic_similarity": 0.247,
+        "hard_requirements": 1.0,
+        "behavioral_signals": 0.894,
+        "career_trajectory": 1.0,
+        "llm_holistic": 0.98,
+        "final_score": 0.83
+      },
+      "requirement_checks": [
+        [
+          "5+ years experience",
+          true
+        ],
+        [
+          "Python + ML fundamentals",
+          true
+        ],
+        [
+          "Production / MLOps",
+          true
+        ],
+        [
+          "SQL / data pipelines",
+          true
+        ],
+        [
+          "Cloud platform",
+          true
+        ]
+      ],
+      "llm_tier": "Strong Yes",
+      "strengths": [
+        "13 years ML experience"
+      ],
+      "concerns": [],
+      "verdict": "Strong 13-yr ML candidate with broad technical coverage."
+    },
+    {
+      "rank": 2,
+      "candidate_id": "C034",
+      "name": "Anjali Mishra",
+      "current_title": "Staff ML Engineer",
+      "years_experience": 12,
+      "education": "M.Tech Computer Science \u2013 Anna University",
+      "top_skills": [
+        "Machine Learning",
+        "PyTorch",
+        "TensorFlow",
+        "Computer Vision",
+        "Python",
+        "XGBoost"
+      ],
+      "companies": [
+        "Wipro",
+        "Zoho",
+        "MakeMyTrip"
+      ],
+      "scores": {
+        "semantic_similarity": 0.306,
+        "hard_requirements": 1.0,
+        "behavioral_signals": 0.65,
+        "career_trajectory": 0.95,
+        "llm_holistic": 0.98,
+        "final_score": 0.797
+      },
+      "requirement_checks": [
+        [
+          "5+ years experience",
+          true
+        ],
+        [
+          "Python + ML fundamentals",
+          true
+        ],
+        [
+          "Production / MLOps",
+          true
+        ],
+        [
+          "SQL / data pipelines",
+          true
+        ],
+        [
+          "Cloud platform",
+          true
+        ]
+      ],
+      "llm_tier": "Strong Yes",
+      "strengths": [
+        "12 years ML experience"
+      ],
+      "concerns": [],
+      "verdict": "Strong 12-yr ML candidate with broad technical coverage."
+    },
+    {
+      "rank": 3,
+      "candidate_id": "C019",
+      "name": "Gaurav Tiwari",
+      "current_title": "Senior ML Engineer",
+      "years_experience": 6,
+      "education": "M.Tech Mathematics \u2013 Anna University",
+      "top_skills": [
+        "XGBoost",
+        "NLP",
+        "Python",
+        "Power BI",
+        "dbt",
+        "Airflow"
+      ],
+      "companies": [
+        "MakeMyTrip"
+      ],
+      "scores": {
+        "semantic_similarity": 0.288,
+        "hard_requirements": 1.0,
+        "behavioral_signals": 0.82,
+        "career_trajectory": 0.75,
+        "llm_holistic": 0.946,
+        "final_score": 0.782
+      },
+      "requirement_checks": [
+        [
+          "5+ years experience",
+          true
+        ],
+        [
+          "Python + ML fundamentals",
+          true
+        ],
+        [
+          "Production / MLOps",
+          true
+        ],
+        [
+          "SQL / data pipelines",
+          true
+        ],
+        [
+          "Cloud platform",
+          true
+        ]
+      ],
+      "llm_tier": "Strong Yes",
+      "strengths": [
+        "6 years ML experience"
+      ],
+      "concerns": [],
+      "verdict": "Strong 6-yr ML candidate with broad technical coverage."
+    },
+    {
+      "rank": 4,
+      "candidate_id": "C016",
+      "name": "Tanvi Desai",
+      "current_title": "Data Scientist",
+      "years_experience": 12,
+      "education": "M.S. Data Science \u2013 IIT Delhi",
+      "top_skills": [
+        "PyTorch",
+        "Computer Vision",
+        "NLP",
+        "MLOps",
+        "Python",
+        "Machine Learning"
+      ],
+      "companies": [
+        "PhonePe"
+      ],
+      "scores": {
+        "semantic_similarity": 0.29,
+        "hard_requirements": 1.0,
+        "behavioral_signals": 0.764,
+        "career_trajectory": 0.75,
+        "llm_holistic": 0.98,
+        "final_score": 0.781
+      },
+      "requirement_checks": [
+        [
+          "5+ years experience",
+          true
+        ],
+        [
+          "Python + ML fundamentals",
+          true
+        ],
+        [
+          "Production / MLOps",
+          true
+        ],
+        [
+          "SQL / data pipelines",
+          true
+        ],
+        [
+          "Cloud platform",
+          true
+        ]
+      ],
+      "llm_tier": "Strong Yes",
+      "strengths": [
+        "12 years ML experience"
+      ],
+      "concerns": [],
+      "verdict": "Strong 12-yr ML candidate with broad technical coverage."
+    },
+    {
+      "rank": 5,
+      "candidate_id": "C029",
+      "name": "Akash Yadav",
+      "current_title": "Staff ML Engineer",
+      "years_experience": 8,
+      "education": "B.Tech Data Science \u2013 IIT Bombay",
+      "top_skills": [
+        "Python",
+        "TensorFlow",
+        "XGBoost",
+        "MLOps",
+        "LightGBM",
+        "Hadoop"
+      ],
+      "companies": [
+        "Wipro",
+        "Paytm",
+        "Nykaa",
+        "Dream11"
+      ],
+      "scores": {
+        "semantic_similarity": 0.32,
+        "hard_requirements": 1.0,
+        "behavioral_signals": 0.458,
+        "career_trajectory": 1.0,
+        "llm_holistic": 0.98,
+        "final_score": 0.779
+      },
+      "requirement_checks": [
+        [
+          "5+ years experience",
+          true
+        ],
+        [
+          "Python + ML fundamentals",
+          true
+        ],
+        [
+          "Production / MLOps",
+          true
+        ],
+        [
+          "SQL / data pipelines",
+          true
+        ],
+        [
+          "Cloud platform",
+          true
+        ]
+      ],
+      "llm_tier": "Strong Yes",
+      "strengths": [
+        "8 years ML experience"
+      ],
+      "concerns": [],
+      "verdict": "Strong 8-yr ML candidate with broad technical coverage."
+    },
+    {
+      "rank": 6,
+      "candidate_id": "C004",
+      "name": "Sneha Iyer",
+      "current_title": "Staff ML Engineer",
+      "years_experience": 9,
+      "education": "M.Tech Electronics Engineering \u2013 NIT Trichy",
+      "top_skills": [
+        "Computer Vision",
+        "Scikit-learn",
+        "LightGBM",
+        "Pandas",
+        "ETL",
+        "GCP"
+      ],
+      "companies": [
+        "PhonePe",
+        "InMobi",
+        "Meesho"
+      ],
+      "scores": {
+        "semantic_similarity": 0.351,
+        "hard_requirements": 0.8,
+        "behavioral_signals": 0.861,
+        "career_trajectory": 0.95,
+        "llm_holistic": 0.98,
+        "final_score": 0.778
+      },
+      "requirement_checks": [
+        [
+          "5+ years experience",
+          true
+        ],
+        [
+          "Python + ML fundamentals",
+          false
+        ],
+        [
+          "Production / MLOps",
+          true
+        ],
+        [
+          "SQL / data pipelines",
+          true
+        ],
+        [
+          "Cloud platform",
+          true
+        ]
+      ],
+      "llm_tier": "Strong Yes",
+      "strengths": [
+        "9 years ML experience"
+      ],
+      "concerns": [],
+      "verdict": "Strong 9-yr ML candidate with broad technical coverage."
+    },
+    {
+      "rank": 7,
+      "candidate_id": "C026",
+      "name": "Ayesha Khan",
+      "current_title": "Data Scientist",
+      "years_experience": 10,
+      "education": "B.Tech Data Science \u2013 IIIT Hyderabad",
+      "top_skills": [
+        "Python",
+        "Deep Learning",
+        "PyTorch",
+        "MLOps",
+        "Machine Learning",
+        "Airflow"
+      ],
+      "companies": [
+        "InMobi",
+        "Amazon",
+        "Freshworks",
+        "PolicyBazaar"
+      ],
+      "scores": {
+        "semantic_similarity": 0.201,
+        "hard_requirements": 1.0,
+        "behavioral_signals": 0.667,
+        "career_trajectory": 0.9,
+        "llm_holistic": 0.98,
+        "final_score": 0.771
+      },
+      "requirement_checks": [
+        [
+          "5+ years experience",
+          true
+        ],
+        [
+          "Python + ML fundamentals",
+          true
+        ],
+        [
+          "Production / MLOps",
+          true
+        ],
+        [
+          "SQL / data pipelines",
+          true
+        ],
+        [
+          "Cloud platform",
+          true
+        ]
+      ],
+      "llm_tier": "Strong Yes",
+      "strengths": [
+        "10 years ML experience"
+      ],
+      "concerns": [],
+      "verdict": "Strong 10-yr ML candidate with broad technical coverage."
+    },
+    {
+      "rank": 8,
+      "candidate_id": "C023",
+      "name": "Souvik Das",
+      "current_title": "AI Research Engineer",
+      "years_experience": 10,
+      "education": "M.S. Computer Science \u2013 VIT",
+      "top_skills": [
+        "MLOps",
+        "Deep Learning",
+        "Machine Learning",
+        "Python",
+        "Computer Vision",
+        "SQL"
+      ],
+      "companies": [
+        "Microsoft"
+      ],
+      "scores": {
+        "semantic_similarity": 0.211,
+        "hard_requirements": 1.0,
+        "behavioral_signals": 0.759,
+        "career_trajectory": 0.75,
+        "llm_holistic": 0.98,
+        "final_score": 0.765
+      },
+      "requirement_checks": [
+        [
+          "5+ years experience",
+          true
+        ],
+        [
+          "Python + ML fundamentals",
+          true
+        ],
+        [
+          "Production / MLOps",
+          true
+        ],
+        [
+          "SQL / data pipelines",
+          true
+        ],
+        [
+          "Cloud platform",
+          true
+        ]
+      ],
+      "llm_tier": "Strong Yes",
+      "strengths": [
+        "10 years ML experience"
+      ],
+      "concerns": [],
+      "verdict": "Strong 10-yr ML candidate with broad technical coverage."
+    },
+    {
+      "rank": 9,
+      "candidate_id": "C030",
+      "name": "Kavya Reddy",
+      "current_title": "Senior Data Scientist",
+      "years_experience": 10,
+      "education": "M.Tech Data Science \u2013 VIT",
+      "top_skills": [
+        "NLP",
+        "Machine Learning",
+        "XGBoost",
+        "PyTorch",
+        "Scikit-learn",
+        "Deep Learning"
+      ],
+      "companies": [
+        "InMobi",
+        "Nykaa",
+        "Meesho",
+        "Swiggy"
+      ],
+      "scores": {
+        "semantic_similarity": 0.221,
+        "hard_requirements": 0.8,
+        "behavioral_signals": 0.875,
+        "career_trajectory": 1.0,
+        "llm_holistic": 0.98,
+        "final_score": 0.761
+      },
+      "requirement_checks": [
+        [
+          "5+ years experience",
+          true
+        ],
+        [
+          "Python + ML fundamentals",
+          false
+        ],
+        [
+          "Production / MLOps",
+          true
+        ],
+        [
+          "SQL / data pipelines",
+          true
+        ],
+        [
+          "Cloud platform",
+          true
+        ]
+      ],
+      "llm_tier": "Strong Yes",
+      "strengths": [
+        "10 years ML experience"
+      ],
+      "concerns": [],
+      "verdict": "Strong 10-yr ML candidate with broad technical coverage."
+    },
+    {
+      "rank": 10,
+      "candidate_id": "C017",
+      "name": "Nikhil Rajan",
+      "current_title": "Senior ML Engineer",
+      "years_experience": 10,
+      "education": "M.S. Electronics Engineering \u2013 NIT Trichy",
+      "top_skills": [
+        "TensorFlow",
+        "MLOps",
+        "PyTorch",
+        "Pandas",
+        "NumPy",
+        "Spark"
+      ],
+      "companies": [
+        "Amazon",
+        "MakeMyTrip",
+        "Ola",
+        "Meesho"
+      ],
+      "scores": {
+        "semantic_similarity": 0.205,
+        "hard_requirements": 0.8,
+        "behavioral_signals": 0.861,
+        "career_trajectory": 1.0,
+        "llm_holistic": 0.98,
+        "final_score": 0.756
+      },
+      "requirement_checks": [
+        [
+          "5+ years experience",
+          true
+        ],
+        [
+          "Python + ML fundamentals",
+          false
+        ],
+        [
+          "Production / MLOps",
+          true
+        ],
+        [
+          "SQL / data pipelines",
+          true
+        ],
+        [
+          "Cloud platform",
+          true
+        ]
+      ],
+      "llm_tier": "Strong Yes",
+      "strengths": [
+        "10 years ML experience"
+      ],
+      "concerns": [],
+      "verdict": "Strong 10-yr ML candidate with broad technical coverage."
+    },
+    {
+      "rank": 11,
+      "candidate_id": "C041",
+      "name": "Chirag Kapoor",
+      "current_title": "Senior ML Engineer",
+      "years_experience": 12,
+      "education": "B.Tech Electronics Engineering \u2013 VIT",
+      "top_skills": [
+        "LightGBM",
+        "NLP",
+        "MLOps",
+        "Deep Learning",
+        "PyTorch",
+        "NumPy"
+      ],
+      "companies": [
+        "Zoho",
+        "Meesho"
+      ],
+      "scores": {
+        "semantic_similarity": 0.241,
+        "hard_requirements": 0.8,
+        "behavioral_signals": 0.884,
+        "career_trajectory": 0.9,
+        "llm_holistic": 0.98,
+        "final_score": 0.752
+      },
+      "requirement_checks": [
+        [
+          "5+ years experience",
+          true
+        ],
+        [
+          "Python + ML fundamentals",
+          false
+        ],
+        [
+          "Production / MLOps",
+          true
+        ],
+        [
+          "SQL / data pipelines",
+          true
+        ],
+        [
+          "Cloud platform",
+          true
+        ]
+      ],
+      "llm_tier": "Strong Yes",
+      "strengths": [
+        "12 years ML experience"
+      ],
+      "concerns": [],
+      "verdict": "Strong 12-yr ML candidate with broad technical coverage."
+    },
+    {
+      "rank": 12,
+      "candidate_id": "C021",
+      "name": "Tarun Chandra",
+      "current_title": "Research Scientist",
+      "years_experience": 9,
+      "education": "M.Tech Mathematics \u2013 IIT Bombay",
+      "top_skills": [
+        "Python",
+        "Deep Learning",
+        "XGBoost",
+        "Computer Vision",
+        "MLOps",
+        "TensorFlow"
+      ],
+      "companies": [
+        "Paytm"
+      ],
+      "scores": {
+        "semantic_similarity": 0.259,
+        "hard_requirements": 1.0,
+        "behavioral_signals": 0.643,
+        "career_trajectory": 0.75,
+        "llm_holistic": 0.923,
+        "final_score": 0.745
+      },
+      "requirement_checks": [
+        [
+          "5+ years experience",
+          true
+        ],
+        [
+          "Python + ML fundamentals",
+          true
+        ],
+        [
+          "Production / MLOps",
+          true
+        ],
+        [
+          "SQL / data pipelines",
+          true
+        ],
+        [
+          "Cloud platform",
+          true
+        ]
+      ],
+      "llm_tier": "Strong Yes",
+      "strengths": [
+        "9 years ML experience"
+      ],
+      "concerns": [],
+      "verdict": "Strong 9-yr ML candidate with broad technical coverage."
+    },
+    {
+      "rank": 13,
+      "candidate_id": "C009",
+      "name": "Aditya Kumar",
+      "current_title": "Senior Data Scientist",
+      "years_experience": 13,
+      "education": "B.E. Computer Science \u2013 VIT",
+      "top_skills": [
+        "Scikit-learn",
+        "TensorFlow",
+        "Computer Vision",
+        "Pandas",
+        "ETL",
+        "Airflow"
+      ],
+      "companies": [
+        "Flipkart",
+        "Zerodha"
+      ],
+      "scores": {
+        "semantic_similarity": 0.174,
+        "hard_requirements": 0.8,
+        "behavioral_signals": 0.92,
+        "career_trajectory": 0.9,
+        "llm_holistic": 0.98,
+        "final_score": 0.744
+      },
+      "requirement_checks": [
+        [
+          "5+ years experience",
+          true
+        ],
+        [
+          "Python + ML fundamentals",
+          false
+        ],
+        [
+          "Production / MLOps",
+          true
+        ],
+        [
+          "SQL / data pipelines",
+          true
+        ],
+        [
+          "Cloud platform",
+          true
+        ]
+      ],
+      "llm_tier": "Strong Yes",
+      "strengths": [
+        "13 years ML experience"
+      ],
+      "concerns": [],
+      "verdict": "Strong 13-yr ML candidate with broad technical coverage."
+    },
+    {
+      "rank": 14,
+      "candidate_id": "C040",
+      "name": "Ishita Bose",
+      "current_title": "Principal Data Scientist",
+      "years_experience": 10,
+      "education": "B.Tech Data Science \u2013 IIT Bombay",
+      "top_skills": [
+        "TensorFlow",
+        "Deep Learning",
+        "LightGBM",
+        "NLP",
+        "MLOps",
+        "dbt"
+      ],
+      "companies": [
+        "CRED",
+        "MakeMyTrip"
+      ],
+      "scores": {
+        "semantic_similarity": 0.25,
+        "hard_requirements": 0.8,
+        "behavioral_signals": 0.73,
+        "career_trajectory": 0.9,
+        "llm_holistic": 0.98,
+        "final_score": 0.731
+      },
+      "requirement_checks": [
+        [
+          "5+ years experience",
+          true
+        ],
+        [
+          "Python + ML fundamentals",
+          false
+        ],
+        [
+          "Production / MLOps",
+          true
+        ],
+        [
+          "SQL / data pipelines",
+          true
+        ],
+        [
+          "Cloud platform",
+          true
+        ]
+      ],
+      "llm_tier": "Strong Yes",
+      "strengths": [
+        "10 years ML experience"
+      ],
+      "concerns": [],
+      "verdict": "Strong 10-yr ML candidate with broad technical coverage."
+    },
+    {
+      "rank": 15,
+      "candidate_id": "C039",
+      "name": "Vivek Goyal",
+      "current_title": "Staff ML Engineer",
+      "years_experience": 11,
+      "education": "M.Tech Mathematics \u2013 Anna University",
+      "top_skills": [
+        "LightGBM",
+        "NLP",
+        "PyTorch",
+        "Hadoop",
+        "dbt",
+        "Spark"
+      ],
+      "companies": [
+        "Paytm"
+      ],
+      "scores": {
+        "semantic_similarity": 0.266,
+        "hard_requirements": 0.8,
+        "behavioral_signals": 0.701,
+        "career_trajectory": 0.85,
+        "llm_holistic": 0.98,
+        "final_score": 0.722
+      },
+      "requirement_checks": [
+        [
+          "5+ years experience",
+          true
+        ],
+        [
+          "Python + ML fundamentals",
+          false
+        ],
+        [
+          "Production / MLOps",
+          true
+        ],
+        [
+          "SQL / data pipelines",
+          true
+        ],
+        [
+          "Cloud platform",
+          true
+        ]
+      ],
+      "llm_tier": "Strong Yes",
+      "strengths": [
+        "11 years ML experience"
+      ],
+      "concerns": [],
+      "verdict": "Strong 11-yr ML candidate with broad technical coverage."
+    },
+    {
+      "rank": 16,
+      "candidate_id": "C008",
+      "name": "Divya Menon",
+      "current_title": "ML Engineer",
+      "years_experience": 11,
+      "education": "B.E. Electronics Engineering \u2013 IIIT Hyderabad",
+      "top_skills": [
+        "MLOps",
+        "Machine Learning",
+        "Deep Learning",
+        "PyTorch",
+        "Python",
+        "Power BI"
+      ],
+      "companies": [
+        "Amazon"
+      ],
+      "scores": {
+        "semantic_similarity": 0.269,
+        "hard_requirements": 0.8,
+        "behavioral_signals": 0.841,
+        "career_trajectory": 0.75,
+        "llm_holistic": 0.932,
+        "final_score": 0.719
+      },
+      "requirement_checks": [
+        [
+          "5+ years experience",
+          true
+        ],
+        [
+          "Python + ML fundamentals",
+          true
+        ],
+        [
+          "Production / MLOps",
+          true
+        ],
+        [
+          "SQL / data pipelines",
+          false
+        ],
+        [
+          "Cloud platform",
+          true
+        ]
+      ],
+      "llm_tier": "Strong Yes",
+      "strengths": [
+        "11 years ML experience"
+      ],
+      "concerns": [],
+      "verdict": "Strong 11-yr ML candidate with broad technical coverage."
+    },
+    {
+      "rank": 17,
+      "candidate_id": "C028",
+      "name": "Deepika Nair",
+      "current_title": "Principal Data Scientist",
+      "years_experience": 13,
+      "education": "M.S. Mathematics \u2013 IIT Delhi",
+      "top_skills": [
+        "Computer Vision",
+        "TensorFlow",
+        "XGBoost",
+        "Python",
+        "PyTorch",
+        "Hadoop"
+      ],
+      "companies": [
+        "Microsoft"
+      ],
+      "scores": {
+        "semantic_similarity": 0.139,
+        "hard_requirements": 0.8,
+        "behavioral_signals": 0.81,
+        "career_trajectory": 0.85,
+        "llm_holistic": 0.98,
+        "final_score": 0.713
+      },
+      "requirement_checks": [
+        [
+          "5+ years experience",
+          true
+        ],
+        [
+          "Python + ML fundamentals",
+          true
+        ],
+        [
+          "Production / MLOps",
+          true
+        ],
+        [
+          "SQL / data pipelines",
+          true
+        ],
+        [
+          "Cloud platform",
+          false
+        ]
+      ],
+      "llm_tier": "Strong Yes",
+      "strengths": [
+        "13 years ML experience"
+      ],
+      "concerns": [],
+      "verdict": "Strong 13-yr ML candidate with broad technical coverage."
+    },
+    {
+      "rank": 18,
+      "candidate_id": "C007",
+      "name": "Karan Singh",
+      "current_title": "ML Engineer",
+      "years_experience": 8,
+      "education": "M.S. Data Science \u2013 IISc Bangalore",
+      "top_skills": [
+        "Python",
+        "NLP",
+        "Machine Learning",
+        "Deep Learning",
+        "Tableau",
+        "Pandas"
+      ],
+      "companies": [
+        "Infosys"
+      ],
+      "scores": {
+        "semantic_similarity": 0.229,
+        "hard_requirements": 0.8,
+        "behavioral_signals": 0.836,
+        "career_trajectory": 0.75,
+        "llm_holistic": 0.931,
+        "final_score": 0.71
+      },
+      "requirement_checks": [
+        [
+          "5+ years experience",
+          true
+        ],
+        [
+          "Python + ML fundamentals",
+          true
+        ],
+        [
+          "Production / MLOps",
+          true
+        ],
+        [
+          "SQL / data pipelines",
+          false
+        ],
+        [
+          "Cloud platform",
+          true
+        ]
+      ],
+      "llm_tier": "Strong Yes",
+      "strengths": [
+        "8 years ML experience"
+      ],
+      "concerns": [],
+      "verdict": "Strong 8-yr ML candidate with broad technical coverage."
+    },
+    {
+      "rank": 19,
+      "candidate_id": "C027",
+      "name": "Varun Malhotra",
+      "current_title": "ML Engineer",
+      "years_experience": 8,
+      "education": "Ph.D. Computer Science \u2013 Anna University",
+      "top_skills": [
+        "Machine Learning",
+        "MLOps",
+        "NLP",
+        "TensorFlow",
+        "LightGBM",
+        "XGBoost"
+      ],
+      "companies": [
+        "InMobi",
+        "Amazon",
+        "Dream11"
+      ],
+      "scores": {
+        "semantic_similarity": 0.329,
+        "hard_requirements": 0.8,
+        "behavioral_signals": 0.693,
+        "career_trajectory": 0.85,
+        "llm_holistic": 0.858,
+        "final_score": 0.709
+      },
+      "requirement_checks": [
+        [
+          "5+ years experience",
+          true
+        ],
+        [
+          "Python + ML fundamentals",
+          false
+        ],
+        [
+          "Production / MLOps",
+          true
+        ],
+        [
+          "SQL / data pipelines",
+          true
+        ],
+        [
+          "Cloud platform",
+          true
+        ]
+      ],
+      "llm_tier": "Strong Yes",
+      "strengths": [
+        "8 years ML experience"
+      ],
+      "concerns": [],
+      "verdict": "Strong 8-yr ML candidate with broad technical coverage."
+    },
+    {
+      "rank": 20,
+      "candidate_id": "C013",
+      "name": "Rahul Verma",
+      "current_title": "Data Scientist",
+      "years_experience": 10,
+      "education": "M.Tech Statistics \u2013 IIT Bombay",
+      "top_skills": [
+        "Machine Learning",
+        "XGBoost",
+        "Deep Learning",
+        "NumPy",
+        "SQL",
+        "Hadoop"
+      ],
+      "companies": [
+        "Ola",
+        "Microsoft"
+      ],
+      "scores": {
+        "semantic_similarity": 0.255,
+        "hard_requirements": 0.8,
+        "behavioral_signals": 0.825,
+        "career_trajectory": 0.8,
+        "llm_holistic": 0.858,
+        "final_score": 0.706
+      },
+      "requirement_checks": [
+        [
+          "5+ years experience",
+          true
+        ],
+        [
+          "Python + ML fundamentals",
+          false
+        ],
+        [
+          "Production / MLOps",
+          true
+        ],
+        [
+          "SQL / data pipelines",
+          true
+        ],
+        [
+          "Cloud platform",
+          true
+        ]
+      ],
+      "llm_tier": "Strong Yes",
+      "strengths": [
+        "10 years ML experience"
+      ],
+      "concerns": [],
+      "verdict": "Strong 10-yr ML candidate with broad technical coverage."
+    },
+    {
+      "rank": 21,
+      "candidate_id": "C048",
+      "name": "Madhuri Chatterjee",
+      "current_title": "ML Engineer",
+      "years_experience": 6,
+      "education": "B.E. Computer Science \u2013 Anna University",
+      "top_skills": [
+        "TensorFlow",
+        "PyTorch",
+        "Deep Learning",
+        "MLOps",
+        "LightGBM",
+        "Hadoop"
+      ],
+      "companies": [
+        "Dream11",
+        "MakeMyTrip",
+        "Zoho",
+        "Microsoft"
+      ],
+      "scores": {
+        "semantic_similarity": 0.337,
+        "hard_requirements": 0.8,
+        "behavioral_signals": 0.611,
+        "career_trajectory": 0.8,
+        "llm_holistic": 0.873,
+        "final_score": 0.694
+      },
+      "requirement_checks": [
+        [
+          "5+ years experience",
+          true
+        ],
+        [
+          "Python + ML fundamentals",
+          false
+        ],
+        [
+          "Production / MLOps",
+          true
+        ],
+        [
+          "SQL / data pipelines",
+          true
+        ],
+        [
+          "Cloud platform",
+          true
+        ]
+      ],
+      "llm_tier": "Strong Yes",
+      "strengths": [
+        "6 years ML experience"
+      ],
+      "concerns": [],
+      "verdict": "Strong 6-yr ML candidate with broad technical coverage."
+    },
+    {
+      "rank": 22,
+      "candidate_id": "C010",
+      "name": "Pooja Patel",
+      "current_title": "Staff ML Engineer",
+      "years_experience": 7,
+      "education": "M.S. Electronics Engineering \u2013 IIT Madras",
+      "top_skills": [
+        "Scikit-learn",
+        "XGBoost",
+        "NLP",
+        "Machine Learning",
+        "TensorFlow",
+        "Spark"
+      ],
+      "companies": [
+        "Dream11",
+        "InMobi"
+      ],
+      "scores": {
+        "semantic_similarity": 0.211,
+        "hard_requirements": 0.8,
+        "behavioral_signals": 0.557,
+        "career_trajectory": 0.8,
+        "llm_holistic": 0.957,
+        "final_score": 0.677
+      },
+      "requirement_checks": [
+        [
+          "5+ years experience",
+          true
+        ],
+        [
+          "Python + ML fundamentals",
+          false
+        ],
+        [
+          "Production / MLOps",
+          true
+        ],
+        [
+          "SQL / data pipelines",
+          true
+        ],
+        [
+          "Cloud platform",
+          true
+        ]
+      ],
+      "llm_tier": "Strong Yes",
+      "strengths": [
+        "7 years ML experience"
+      ],
+      "concerns": [],
+      "verdict": "Strong 7-yr ML candidate with broad technical coverage."
+    },
+    {
+      "rank": 23,
+      "candidate_id": "C031",
+      "name": "Manish Bhatt",
+      "current_title": "ML Engineer",
+      "years_experience": 10,
+      "education": "M.S. Mathematics \u2013 BITS Pilani",
+      "top_skills": [
+        "LightGBM",
+        "Computer Vision",
+        "TensorFlow",
+        "Tableau",
+        "dbt",
+        "NumPy"
+      ],
+      "companies": [
+        "Dream11",
+        "OYO",
+        "Paytm",
+        "InMobi"
+      ],
+      "scores": {
+        "semantic_similarity": 0.313,
+        "hard_requirements": 0.6,
+        "behavioral_signals": 0.9,
+        "career_trajectory": 0.9,
+        "llm_holistic": 0.8,
+        "final_score": 0.673
+      },
+      "requirement_checks": [
+        [
+          "5+ years experience",
+          true
+        ],
+        [
+          "Python + ML fundamentals",
+          false
+        ],
+        [
+          "Production / MLOps",
+          true
+        ],
+        [
+          "SQL / data pipelines",
+          false
+        ],
+        [
+          "Cloud platform",
+          true
+        ]
+      ],
+      "llm_tier": "Strong Yes",
+      "strengths": [
+        "10 years ML experience"
+      ],
+      "concerns": [],
+      "verdict": "Strong 10-yr ML candidate with some technical coverage."
+    },
+    {
+      "rank": 24,
+      "candidate_id": "C032",
+      "name": "Shruti Banerjee",
+      "current_title": "Data Scientist",
+      "years_experience": 7,
+      "education": "M.S. Electronics Engineering \u2013 IIT Madras",
+      "top_skills": [
+        "Deep Learning",
+        "NLP",
+        "Machine Learning",
+        "XGBoost",
+        "PyTorch",
+        "SQL"
+      ],
+      "companies": [
+        "Microsoft",
+        "Google",
+        "PolicyBazaar",
+        "OYO"
+      ],
+      "scores": {
+        "semantic_similarity": 0.187,
+        "hard_requirements": 0.8,
+        "behavioral_signals": 0.646,
+        "career_trajectory": 0.9,
+        "llm_holistic": 0.774,
+        "final_score": 0.664
+      },
+      "requirement_checks": [
+        [
+          "5+ years experience",
+          true
+        ],
+        [
+          "Python + ML fundamentals",
+          false
+        ],
+        [
+          "Production / MLOps",
+          true
+        ],
+        [
+          "SQL / data pipelines",
+          true
+        ],
+        [
+          "Cloud platform",
+          true
+        ]
+      ],
+      "llm_tier": "Strong Yes",
+      "strengths": [
+        "7 years ML experience"
+      ],
+      "concerns": [],
+      "verdict": "Strong 7-yr ML candidate with broad technical coverage."
+    },
+    {
+      "rank": 25,
+      "candidate_id": "C045",
+      "name": "Pranav Hegde",
+      "current_title": "Staff ML Engineer",
+      "years_experience": 5,
+      "education": "Ph.D. Data Science \u2013 Anna University",
+      "top_skills": [
+        "TensorFlow",
+        "Python",
+        "Machine Learning",
+        "LightGBM",
+        "Deep Learning",
+        "Airflow"
+      ],
+      "companies": [
+        "Flipkart",
+        "OYO",
+        "Ola"
+      ],
+      "scores": {
+        "semantic_similarity": 0.22,
+        "hard_requirements": 1.0,
+        "behavioral_signals": 0.428,
+        "career_trajectory": 0.55,
+        "llm_holistic": 0.818,
+        "final_score": 0.654
+      },
+      "requirement_checks": [
+        [
+          "5+ years experience",
+          true
+        ],
+        [
+          "Python + ML fundamentals",
+          true
+        ],
+        [
+          "Production / MLOps",
+          true
+        ],
+        [
+          "SQL / data pipelines",
+          true
+        ],
+        [
+          "Cloud platform",
+          true
+        ]
+      ],
+      "llm_tier": "Strong Yes",
+      "strengths": [
+        "5 years ML experience"
+      ],
+      "concerns": [],
+      "verdict": "Strong 5-yr ML candidate with broad technical coverage."
+    },
+    {
+      "rank": 26,
+      "candidate_id": "C014",
+      "name": "Neha Bhat",
+      "current_title": "Principal Data Scientist",
+      "years_experience": 10,
+      "education": "B.E. Statistics \u2013 IIIT Hyderabad",
+      "top_skills": [
+        "PyTorch",
+        "Computer Vision",
+        "XGBoost",
+        "Spark",
+        "Pandas",
+        "Tableau"
+      ],
+      "companies": [
+        "Lenskart",
+        "Zoho"
+      ],
+      "scores": {
+        "semantic_similarity": 0.211,
+        "hard_requirements": 0.6,
+        "behavioral_signals": 0.8,
+        "career_trajectory": 0.9,
+        "llm_holistic": 0.87,
+        "final_score": 0.651
+      },
+      "requirement_checks": [
+        [
+          "5+ years experience",
+          true
+        ],
+        [
+          "Python + ML fundamentals",
+          false
+        ],
+        [
+          "Production / MLOps",
+          false
+        ],
+        [
+          "SQL / data pipelines",
+          true
+        ],
+        [
+          "Cloud platform",
+          true
+        ]
+      ],
+      "llm_tier": "Strong Yes",
+      "strengths": [
+        "10 years ML experience"
+      ],
+      "concerns": [],
+      "verdict": "Strong 10-yr ML candidate with some technical coverage."
+    },
+    {
+      "rank": 27,
+      "candidate_id": "C001",
+      "name": "Arjun Mehta",
+      "current_title": "AI Research Engineer",
+      "years_experience": 11,
+      "education": "B.Tech Statistics \u2013 IIIT Hyderabad",
+      "top_skills": [
+        "Python",
+        "PyTorch",
+        "TensorFlow",
+        "NumPy",
+        "Pandas",
+        "Terraform"
+      ],
+      "companies": [
+        "Zomato",
+        "Microsoft",
+        "Flipkart"
+      ],
+      "scores": {
+        "semantic_similarity": 0.32,
+        "hard_requirements": 0.6,
+        "behavioral_signals": 0.804,
+        "career_trajectory": 0.85,
+        "llm_holistic": 0.761,
+        "final_score": 0.644
+      },
+      "requirement_checks": [
+        [
+          "5+ years experience",
+          true
+        ],
+        [
+          "Python + ML fundamentals",
+          false
+        ],
+        [
+          "Production / MLOps",
+          true
+        ],
+        [
+          "SQL / data pipelines",
+          false
+        ],
+        [
+          "Cloud platform",
+          true
+        ]
+      ],
+      "llm_tier": "Strong Yes",
+      "strengths": [
+        "11 years ML experience"
+      ],
+      "concerns": [],
+      "verdict": "Strong 11-yr ML candidate with some technical coverage."
+    },
+    {
+      "rank": 28,
+      "candidate_id": "C002",
+      "name": "Priya Sharma",
+      "current_title": "Data Scientist",
+      "years_experience": 14,
+      "education": "M.S. Data Science \u2013 BITS Pilani",
+      "top_skills": [
+        "XGBoost",
+        "PyTorch",
+        "LightGBM",
+        "ETL",
+        "NumPy",
+        "Tableau"
+      ],
+      "companies": [
+        "Flipkart"
+      ],
+      "scores": {
+        "semantic_similarity": 0.213,
+        "hard_requirements": 0.6,
+        "behavioral_signals": 0.945,
+        "career_trajectory": 0.75,
+        "llm_holistic": 0.783,
+        "final_score": 0.633
+      },
+      "requirement_checks": [
+        [
+          "5+ years experience",
+          true
+        ],
+        [
+          "Python + ML fundamentals",
+          false
+        ],
+        [
+          "Production / MLOps",
+          false
+        ],
+        [
+          "SQL / data pipelines",
+          true
+        ],
+        [
+          "Cloud platform",
+          true
+        ]
+      ],
+      "llm_tier": "Strong Yes",
+      "strengths": [
+        "14 years ML experience"
+      ],
+      "concerns": [],
+      "verdict": "Strong 14-yr ML candidate with some technical coverage."
+    },
+    {
+      "rank": 29,
+      "candidate_id": "C038",
+      "name": "Preeti Dubey",
+      "current_title": "ML Engineer",
+      "years_experience": 14,
+      "education": "Ph.D. Electronics Engineering \u2013 IIT Madras",
+      "top_skills": [
+        "Machine Learning",
+        "NLP",
+        "Deep Learning",
+        "NumPy",
+        "Tableau",
+        "ETL"
+      ],
+      "companies": [
+        "InMobi",
+        "Swiggy"
+      ],
+      "scores": {
+        "semantic_similarity": 0.182,
+        "hard_requirements": 0.6,
+        "behavioral_signals": 0.879,
+        "career_trajectory": 0.8,
+        "llm_holistic": 0.774,
+        "final_score": 0.623
+      },
+      "requirement_checks": [
+        [
+          "5+ years experience",
+          true
+        ],
+        [
+          "Python + ML fundamentals",
+          false
+        ],
+        [
+          "Production / MLOps",
+          true
+        ],
+        [
+          "SQL / data pipelines",
+          true
+        ],
+        [
+          "Cloud platform",
+          false
+        ]
+      ],
+      "llm_tier": "Strong Yes",
+      "strengths": [
+        "14 years ML experience"
+      ],
+      "concerns": [],
+      "verdict": "Strong 14-yr ML candidate with some technical coverage."
+    },
+    {
+      "rank": 30,
+      "candidate_id": "C050",
+      "name": "Nidhi Acharya",
+      "current_title": "ML Engineer",
+      "years_experience": 10,
+      "education": "M.Tech Computer Science \u2013 IIT Madras",
+      "top_skills": [
+        "PyTorch",
+        "Deep Learning",
+        "TensorFlow",
+        "Scikit-learn",
+        "Machine Learning",
+        "NLP"
+      ],
+      "companies": [
+        "Flipkart"
+      ],
+      "scores": {
+        "semantic_similarity": 0.195,
+        "hard_requirements": 0.6,
+        "behavioral_signals": 0.899,
+        "career_trajectory": 0.75,
+        "llm_holistic": 0.77,
+        "final_score": 0.62
+      },
+      "requirement_checks": [
+        [
+          "5+ years experience",
+          true
+        ],
+        [
+          "Python + ML fundamentals",
+          false
+        ],
+        [
+          "Production / MLOps",
+          false
+        ],
+        [
+          "SQL / data pipelines",
+          true
+        ],
+        [
+          "Cloud platform",
+          true
+        ]
+      ],
+      "llm_tier": "Strong Yes",
+      "strengths": [
+        "10 years ML experience"
+      ],
+      "concerns": [],
+      "verdict": "Strong 10-yr ML candidate with some technical coverage."
+    },
+    {
+      "rank": 31,
+      "candidate_id": "C025",
+      "name": "Harish Babu",
+      "current_title": "Senior ML Engineer",
+      "years_experience": 11,
+      "education": "Ph.D. Statistics \u2013 NIT Trichy",
+      "top_skills": [
+        "NLP",
+        "Scikit-learn",
+        "Python",
+        "XGBoost",
+        "Deep Learning",
+        "Pandas"
+      ],
+      "companies": [
+        "OYO",
+        "Microsoft",
+        "Swiggy"
+      ],
+      "scores": {
+        "semantic_similarity": 0.302,
+        "hard_requirements": 0.4,
+        "behavioral_signals": 0.89,
+        "career_trajectory": 0.95,
+        "llm_holistic": 0.807,
+        "final_score": 0.618
+      },
+      "requirement_checks": [
+        [
+          "5+ years experience",
+          true
+        ],
+        [
+          "Python + ML fundamentals",
+          true
+        ],
+        [
+          "Production / MLOps",
+          false
+        ],
+        [
+          "SQL / data pipelines",
+          false
+        ],
+        [
+          "Cloud platform",
+          false
+        ]
+      ],
+      "llm_tier": "Strong Yes",
+      "strengths": [
+        "11 years ML experience"
+      ],
+      "concerns": [],
+      "verdict": "Strong 11-yr ML candidate with some technical coverage."
+    },
+    {
+      "rank": 32,
+      "candidate_id": "C049",
+      "name": "Rajesh Srivastava",
+      "current_title": "Principal Data Scientist",
+      "years_experience": 12,
+      "education": "M.S. Mathematics \u2013 IISc Bangalore",
+      "top_skills": [
+        "LightGBM",
+        "TensorFlow",
+        "Scikit-learn",
+        "PyTorch",
+        "Spark",
+        "Tableau"
+      ],
+      "companies": [
+        "Zerodha",
+        "Amazon",
+        "Lenskart",
+        "Freshworks"
+      ],
+      "scores": {
+        "semantic_similarity": 0.215,
+        "hard_requirements": 0.4,
+        "behavioral_signals": 0.9,
+        "career_trajectory": 1.0,
+        "llm_holistic": 0.82,
+        "final_score": 0.612
+      },
+      "requirement_checks": [
+        [
+          "5+ years experience",
+          true
+        ],
+        [
+          "Python + ML fundamentals",
+          false
+        ],
+        [
+          "Production / MLOps",
+          false
+        ],
+        [
+          "SQL / data pipelines",
+          true
+        ],
+        [
+          "Cloud platform",
+          false
+        ]
+      ],
+      "llm_tier": "Strong Yes",
+      "strengths": [
+        "12 years ML experience"
+      ],
+      "concerns": [],
+      "verdict": "Strong 12-yr ML candidate with some technical coverage."
+    },
+    {
+      "rank": 33,
+      "candidate_id": "C011",
+      "name": "Siddharth Joshi",
+      "current_title": "Staff ML Engineer",
+      "years_experience": 9,
+      "education": "M.Tech Statistics \u2013 Anna University",
+      "top_skills": [
+        "Machine Learning",
+        "TensorFlow",
+        "PyTorch",
+        "Computer Vision",
+        "XGBoost",
+        "NumPy"
+      ],
+      "companies": [
+        "TCS",
+        "MakeMyTrip",
+        "Ola",
+        "Amazon"
+      ],
+      "scores": {
+        "semantic_similarity": 0.197,
+        "hard_requirements": 0.6,
+        "behavioral_signals": 0.509,
+        "career_trajectory": 1.0,
+        "llm_holistic": 0.803,
+        "final_score": 0.606
+      },
+      "requirement_checks": [
+        [
+          "5+ years experience",
+          true
+        ],
+        [
+          "Python + ML fundamentals",
+          false
+        ],
+        [
+          "Production / MLOps",
+          false
+        ],
+        [
+          "SQL / data pipelines",
+          true
+        ],
+        [
+          "Cloud platform",
+          true
+        ]
+      ],
+      "llm_tier": "Strong Yes",
+      "strengths": [
+        "9 years ML experience"
+      ],
+      "concerns": [],
+      "verdict": "Strong 9-yr ML candidate with some technical coverage."
+    },
+    {
+      "rank": 34,
+      "candidate_id": "C015",
+      "name": "Amit Saxena",
+      "current_title": "AI Research Engineer",
+      "years_experience": 8,
+      "education": "M.Tech Data Science \u2013 NIT Trichy",
+      "top_skills": [
+        "Deep Learning",
+        "LightGBM",
+        "TensorFlow",
+        "Scikit-learn",
+        "XGBoost",
+        "ETL"
+      ],
+      "companies": [
+        "InMobi",
+        "Nykaa",
+        "CRED"
+      ],
+      "scores": {
+        "semantic_similarity": 0.231,
+        "hard_requirements": 0.6,
+        "behavioral_signals": 0.697,
+        "career_trajectory": 0.85,
+        "llm_holistic": 0.729,
+        "final_score": 0.604
+      },
+      "requirement_checks": [
+        [
+          "5+ years experience",
+          true
+        ],
+        [
+          "Python + ML fundamentals",
+          false
+        ],
+        [
+          "Production / MLOps",
+          true
+        ],
+        [
+          "SQL / data pipelines",
+          true
+        ],
+        [
+          "Cloud platform",
+          false
+        ]
+      ],
+      "llm_tier": "Yes",
+      "strengths": [
+        "8 years ML experience"
+      ],
+      "concerns": [],
+      "verdict": "Solid 8-yr ML candidate with some technical coverage."
+    },
+    {
+      "rank": 35,
+      "candidate_id": "C033",
+      "name": "Parth Shah",
+      "current_title": "Data Scientist",
+      "years_experience": 11,
+      "education": "B.E. Electronics Engineering \u2013 IISc Bangalore",
+      "top_skills": [
+        "LightGBM",
+        "PyTorch",
+        "XGBoost",
+        "NLP",
+        "Machine Learning",
+        "MLOps"
+      ],
+      "companies": [
+        "PhonePe",
+        "Wipro"
+      ],
+      "scores": {
+        "semantic_similarity": 0.183,
+        "hard_requirements": 0.6,
+        "behavioral_signals": 0.7,
+        "career_trajectory": 0.8,
+        "llm_holistic": 0.8,
+        "final_score": 0.602
+      },
+      "requirement_checks": [
+        [
+          "5+ years experience",
+          true
+        ],
+        [
+          "Python + ML fundamentals",
+          false
+        ],
+        [
+          "Production / MLOps",
+          true
+        ],
+        [
+          "SQL / data pipelines",
+          true
+        ],
+        [
+          "Cloud platform",
+          false
+        ]
+      ],
+      "llm_tier": "Strong Yes",
+      "strengths": [
+        "11 years ML experience"
+      ],
+      "concerns": [],
+      "verdict": "Strong 11-yr ML candidate with some technical coverage."
+    },
+    {
+      "rank": 36,
+      "candidate_id": "C047",
+      "name": "Deepak Fernandes",
+      "current_title": "Data Scientist",
+      "years_experience": 7,
+      "education": "B.E. Electronics Engineering \u2013 IIT Bombay",
+      "top_skills": [
+        "TensorFlow",
+        "Python",
+        "Computer Vision",
+        "PyTorch",
+        "Power BI",
+        "Airflow"
+      ],
+      "companies": [
+        "Lenskart",
+        "TCS"
+      ],
+      "scores": {
+        "semantic_similarity": 0.108,
+        "hard_requirements": 0.8,
+        "behavioral_signals": 0.55,
+        "career_trajectory": 0.7,
+        "llm_holistic": 0.705,
+        "final_score": 0.59
+      },
+      "requirement_checks": [
+        [
+          "5+ years experience",
+          true
+        ],
+        [
+          "Python + ML fundamentals",
+          false
+        ],
+        [
+          "Production / MLOps",
+          true
+        ],
+        [
+          "SQL / data pipelines",
+          true
+        ],
+        [
+          "Cloud platform",
+          true
+        ]
+      ],
+      "llm_tier": "Yes",
+      "strengths": [
+        "7 years ML experience"
+      ],
+      "concerns": [],
+      "verdict": "Solid 7-yr ML candidate with broad technical coverage."
+    },
+    {
+      "rank": 37,
+      "candidate_id": "C037",
+      "name": "Arnav Sen",
+      "current_title": "Research Scientist",
+      "years_experience": 10,
+      "education": "B.Tech Mathematics \u2013 Anna University",
+      "top_skills": [
+        "LightGBM",
+        "TensorFlow",
+        "Machine Learning",
+        "Deep Learning",
+        "XGBoost",
+        "dbt"
+      ],
+      "companies": [
+        "Zerodha",
+        "MakeMyTrip",
+        "Microsoft"
+      ],
+      "scores": {
+        "semantic_similarity": 0.254,
+        "hard_requirements": 0.4,
+        "behavioral_signals": 0.87,
+        "career_trajectory": 0.85,
+        "llm_holistic": 0.761,
+        "final_score": 0.581
+      },
+      "requirement_checks": [
+        [
+          "5+ years experience",
+          true
+        ],
+        [
+          "Python + ML fundamentals",
+          false
+        ],
+        [
+          "Production / MLOps",
+          true
+        ],
+        [
+          "SQL / data pipelines",
+          false
+        ],
+        [
+          "Cloud platform",
+          false
+        ]
+      ],
+      "llm_tier": "Strong Yes",
+      "strengths": [
+        "10 years ML experience"
+      ],
+      "concerns": [],
+      "verdict": "Strong 10-yr ML candidate with some technical coverage."
+    },
+    {
+      "rank": 38,
+      "candidate_id": "C003",
+      "name": "Rohan Gupta",
+      "current_title": "Data Scientist",
+      "years_experience": 9,
+      "education": "B.Tech Electronics Engineering \u2013 BITS Pilani",
+      "top_skills": [
+        "Computer Vision",
+        "XGBoost",
+        "MLOps",
+        "Scikit-learn",
+        "Machine Learning",
+        "Power BI"
+      ],
+      "companies": [
+        "Amazon",
+        "Razorpay",
+        "Dream11"
+      ],
+      "scores": {
+        "semantic_similarity": 0.205,
+        "hard_requirements": 0.6,
+        "behavioral_signals": 0.503,
+        "career_trajectory": 0.85,
+        "llm_holistic": 0.751,
+        "final_score": 0.574
+      },
+      "requirement_checks": [
+        [
+          "5+ years experience",
+          true
+        ],
+        [
+          "Python + ML fundamentals",
+          false
+        ],
+        [
+          "Production / MLOps",
+          true
+        ],
+        [
+          "SQL / data pipelines",
+          false
+        ],
+        [
+          "Cloud platform",
+          true
+        ]
+      ],
+      "llm_tier": "Strong Yes",
+      "strengths": [
+        "9 years ML experience"
+      ],
+      "concerns": [],
+      "verdict": "Strong 9-yr ML candidate with some technical coverage."
+    },
+    {
+      "rank": 39,
+      "candidate_id": "C035",
+      "name": "Rohit Kulkarni",
+      "current_title": "Data Scientist",
+      "years_experience": 9,
+      "education": "M.S. Mathematics \u2013 IIT Delhi",
+      "top_skills": [
+        "MLOps",
+        "Deep Learning",
+        "LightGBM",
+        "NLP",
+        "Scikit-learn",
+        "NumPy"
+      ],
+      "companies": [
+        "Dream11",
+        "PhonePe",
+        "Lenskart"
+      ],
+      "scores": {
+        "semantic_similarity": 0.163,
+        "hard_requirements": 0.6,
+        "behavioral_signals": 0.513,
+        "career_trajectory": 0.85,
+        "llm_holistic": 0.754,
+        "final_score": 0.568
+      },
+      "requirement_checks": [
+        [
+          "5+ years experience",
+          true
+        ],
+        [
+          "Python + ML fundamentals",
+          false
+        ],
+        [
+          "Production / MLOps",
+          true
+        ],
+        [
+          "SQL / data pipelines",
+          false
+        ],
+        [
+          "Cloud platform",
+          true
+        ]
+      ],
+      "llm_tier": "Strong Yes",
+      "strengths": [
+        "9 years ML experience"
+      ],
+      "concerns": [],
+      "verdict": "Strong 9-yr ML candidate with some technical coverage."
+    },
+    {
+      "rank": 40,
+      "candidate_id": "C020",
+      "name": "Lakshmi Suresh",
+      "current_title": "Staff ML Engineer",
+      "years_experience": 14,
+      "education": "M.Tech Data Science \u2013 IIT Bombay",
+      "top_skills": [
+        "PyTorch",
+        "XGBoost",
+        "Scikit-learn",
+        "Hadoop",
+        "SQL",
+        "Tableau"
+      ],
+      "companies": [
+        "Lenskart",
+        "Freshworks",
+        "PolicyBazaar"
+      ],
+      "scores": {
+        "semantic_similarity": 0.204,
+        "hard_requirements": 0.4,
+        "behavioral_signals": 0.74,
+        "career_trajectory": 0.95,
+        "llm_holistic": 0.762,
+        "final_score": 0.567
+      },
+      "requirement_checks": [
+        [
+          "5+ years experience",
+          true
+        ],
+        [
+          "Python + ML fundamentals",
+          false
+        ],
+        [
+          "Production / MLOps",
+          false
+        ],
+        [
+          "SQL / data pipelines",
+          true
+        ],
+        [
+          "Cloud platform",
+          false
+        ]
+      ],
+      "llm_tier": "Strong Yes",
+      "strengths": [
+        "14 years ML experience"
+      ],
+      "concerns": [],
+      "verdict": "Strong 14-yr ML candidate with some technical coverage."
+    },
+    {
+      "rank": 41,
+      "candidate_id": "C046",
+      "name": "Sunita Rawat",
+      "current_title": "Research Scientist",
+      "years_experience": 14,
+      "education": "B.Tech Mathematics \u2013 IIIT Hyderabad",
+      "top_skills": [
+        "Machine Learning",
+        "TensorFlow",
+        "LightGBM",
+        "MLOps",
+        "PyTorch",
+        "Computer Vision"
+      ],
+      "companies": [
+        "OYO",
+        "Microsoft"
+      ],
+      "scores": {
+        "semantic_similarity": 0.162,
+        "hard_requirements": 0.4,
+        "behavioral_signals": 0.75,
+        "career_trajectory": 0.8,
+        "llm_holistic": 0.715,
+        "final_score": 0.528
+      },
+      "requirement_checks": [
+        [
+          "5+ years experience",
+          true
+        ],
+        [
+          "Python + ML fundamentals",
+          false
+        ],
+        [
+          "Production / MLOps",
+          true
+        ],
+        [
+          "SQL / data pipelines",
+          false
+        ],
+        [
+          "Cloud platform",
+          false
+        ]
+      ],
+      "llm_tier": "Yes",
+      "strengths": [
+        "14 years ML experience"
+      ],
+      "concerns": [],
+      "verdict": "Solid 14-yr ML candidate with some technical coverage."
+    },
+    {
+      "rank": 42,
+      "candidate_id": "C018",
+      "name": "Swathi Pillai",
+      "current_title": "Research Scientist",
+      "years_experience": 2,
+      "education": "Ph.D. Data Science \u2013 BITS Pilani",
+      "top_skills": [
+        "PyTorch",
+        "XGBoost",
+        "MLOps",
+        "LightGBM",
+        "TensorFlow",
+        "Python"
+      ],
+      "companies": [
+        "Nykaa"
+      ],
+      "scores": {
+        "semantic_similarity": 0.223,
+        "hard_requirements": 0.8,
+        "behavioral_signals": 0.377,
+        "career_trajectory": 0.35,
+        "llm_holistic": 0.663,
+        "final_score": 0.526
+      },
+      "requirement_checks": [
+        [
+          "5+ years experience",
+          false
+        ],
+        [
+          "Python + ML fundamentals",
+          true
+        ],
+        [
+          "Production / MLOps",
+          true
+        ],
+        [
+          "SQL / data pipelines",
+          true
+        ],
+        [
+          "Cloud platform",
+          true
+        ]
+      ],
+      "llm_tier": "Yes",
+      "strengths": [],
+      "concerns": [
+        "Below 5-year experience threshold"
+      ],
+      "verdict": "Solid 2-yr ML candidate with broad technical coverage."
+    },
+    {
+      "rank": 43,
+      "candidate_id": "C006",
+      "name": "Ananya Rao",
+      "current_title": "Staff ML Engineer",
+      "years_experience": 4,
+      "education": "B.Tech Data Science \u2013 BITS Pilani",
+      "top_skills": [
+        "LightGBM",
+        "NLP",
+        "Machine Learning",
+        "Power BI",
+        "SQL",
+        "GCP"
+      ],
+      "companies": [
+        "Razorpay",
+        "Dream11"
+      ],
+      "scores": {
+        "semantic_similarity": 0.261,
+        "hard_requirements": 0.6,
+        "behavioral_signals": 0.697,
+        "career_trajectory": 0.4,
+        "llm_holistic": 0.589,
+        "final_score": 0.515
+      },
+      "requirement_checks": [
+        [
+          "5+ years experience",
+          false
+        ],
+        [
+          "Python + ML fundamentals",
+          false
+        ],
+        [
+          "Production / MLOps",
+          true
+        ],
+        [
+          "SQL / data pipelines",
+          true
+        ],
+        [
+          "Cloud platform",
+          true
+        ]
+      ],
+      "llm_tier": "Maybe",
+      "strengths": [],
+      "concerns": [
+        "Below 5-year experience threshold"
+      ],
+      "verdict": "Solid 4-yr ML candidate with some technical coverage."
+    },
+    {
+      "rank": 44,
+      "candidate_id": "C036",
+      "name": "Sonal Choudhary",
+      "current_title": "Senior ML Engineer",
+      "years_experience": 3,
+      "education": "M.S. Mathematics \u2013 IIIT Hyderabad",
+      "top_skills": [
+        "Scikit-learn",
+        "LightGBM",
+        "Python",
+        "MLOps",
+        "PyTorch",
+        "TensorFlow"
+      ],
+      "companies": [
+        "Swiggy"
+      ],
+      "scores": {
+        "semantic_similarity": 0.225,
+        "hard_requirements": 0.8,
+        "behavioral_signals": 0.294,
+        "career_trajectory": 0.25,
+        "llm_holistic": 0.618,
+        "final_score": 0.49
+      },
+      "requirement_checks": [
+        [
+          "5+ years experience",
+          false
+        ],
+        [
+          "Python + ML fundamentals",
+          true
+        ],
+        [
+          "Production / MLOps",
+          true
+        ],
+        [
+          "SQL / data pipelines",
+          true
+        ],
+        [
+          "Cloud platform",
+          true
+        ]
+      ],
+      "llm_tier": "Yes",
+      "strengths": [],
+      "concerns": [
+        "Below 5-year experience threshold"
+      ],
+      "verdict": "Solid 3-yr ML candidate with broad technical coverage."
+    },
+    {
+      "rank": 45,
+      "candidate_id": "C005",
+      "name": "Vikram Nair",
+      "current_title": "Research Scientist",
+      "years_experience": 2,
+      "education": "B.E. Statistics \u2013 IIT Delhi",
+      "top_skills": [
+        "TensorFlow",
+        "Machine Learning",
+        "Python",
+        "Pandas",
+        "Power BI",
+        "Spark"
+      ],
+      "companies": [
+        "InMobi"
+      ],
+      "scores": {
+        "semantic_similarity": 0.225,
+        "hard_requirements": 0.8,
+        "behavioral_signals": 0.277,
+        "career_trajectory": 0.25,
+        "llm_holistic": 0.533,
+        "final_score": 0.471
+      },
+      "requirement_checks": [
+        [
+          "5+ years experience",
+          false
+        ],
+        [
+          "Python + ML fundamentals",
+          true
+        ],
+        [
+          "Production / MLOps",
+          true
+        ],
+        [
+          "SQL / data pipelines",
+          true
+        ],
+        [
+          "Cloud platform",
+          true
+        ]
+      ],
+      "llm_tier": "Maybe",
+      "strengths": [],
+      "concerns": [
+        "Below 5-year experience threshold"
+      ],
+      "verdict": "Solid 2-yr ML candidate with broad technical coverage."
+    },
+    {
+      "rank": 46,
+      "candidate_id": "C022",
+      "name": "Pallavi Nambiar",
+      "current_title": "AI Research Engineer",
+      "years_experience": 3,
+      "education": "M.Tech Data Science \u2013 VIT",
+      "top_skills": [
+        "LightGBM",
+        "PyTorch",
+        "MLOps",
+        "Computer Vision",
+        "SQL",
+        "dbt"
+      ],
+      "companies": [
+        "Ola"
+      ],
+      "scores": {
+        "semantic_similarity": 0.229,
+        "hard_requirements": 0.6,
+        "behavioral_signals": 0.493,
+        "career_trajectory": 0.25,
+        "llm_holistic": 0.578,
+        "final_score": 0.453
+      },
+      "requirement_checks": [
+        [
+          "5+ years experience",
+          false
+        ],
+        [
+          "Python + ML fundamentals",
+          false
+        ],
+        [
+          "Production / MLOps",
+          true
+        ],
+        [
+          "SQL / data pipelines",
+          true
+        ],
+        [
+          "Cloud platform",
+          true
+        ]
+      ],
+      "llm_tier": "Maybe",
+      "strengths": [],
+      "concerns": [
+        "Below 5-year experience threshold"
+      ],
+      "verdict": "Solid 3-yr ML candidate with some technical coverage."
+    },
+    {
+      "rank": 47,
+      "candidate_id": "C043",
+      "name": "Lokesh Pandey",
+      "current_title": "Research Scientist",
+      "years_experience": 5,
+      "education": "M.Tech Mathematics \u2013 IISc Bangalore",
+      "top_skills": [
+        "Deep Learning",
+        "Machine Learning",
+        "TensorFlow",
+        "NLP",
+        "Python",
+        "Power BI"
+      ],
+      "companies": [
+        "Meesho",
+        "TCS"
+      ],
+      "scores": {
+        "semantic_similarity": 0.058,
+        "hard_requirements": 0.6,
+        "behavioral_signals": 0.379,
+        "career_trajectory": 0.5,
+        "llm_holistic": 0.514,
+        "final_score": 0.426
+      },
+      "requirement_checks": [
+        [
+          "5+ years experience",
+          true
+        ],
+        [
+          "Python + ML fundamentals",
+          true
+        ],
+        [
+          "Production / MLOps",
+          false
+        ],
+        [
+          "SQL / data pipelines",
+          true
+        ],
+        [
+          "Cloud platform",
+          false
+        ]
+      ],
+      "llm_tier": "Maybe",
+      "strengths": [
+        "5 years ML experience"
+      ],
+      "concerns": [],
+      "verdict": "Solid 5-yr ML candidate with some technical coverage."
+    },
+    {
+      "rank": 48,
+      "candidate_id": "C042",
+      "name": "Namrata Jain",
+      "current_title": "Senior ML Engineer",
+      "years_experience": 4,
+      "education": "B.E. Mathematics \u2013 VIT",
+      "top_skills": [
+        "MLOps",
+        "LightGBM",
+        "NLP",
+        "XGBoost",
+        "Deep Learning",
+        "dbt"
+      ],
+      "companies": [
+        "MakeMyTrip",
+        "Lenskart"
+      ],
+      "scores": {
+        "semantic_similarity": 0.154,
+        "hard_requirements": 0.4,
+        "behavioral_signals": 0.409,
+        "career_trajectory": 0.4,
+        "llm_holistic": 0.483,
+        "final_score": 0.369
+      },
+      "requirement_checks": [
+        [
+          "5+ years experience",
+          false
+        ],
+        [
+          "Python + ML fundamentals",
+          false
+        ],
+        [
+          "Production / MLOps",
+          true
+        ],
+        [
+          "SQL / data pipelines",
+          false
+        ],
+        [
+          "Cloud platform",
+          true
+        ]
+      ],
+      "llm_tier": "Maybe",
+      "strengths": [],
+      "concerns": [
+        "Below 5-year experience threshold"
+      ],
+      "verdict": "Solid 4-yr ML candidate with some technical coverage."
+    },
+    {
+      "rank": 49,
+      "candidate_id": "C044",
+      "name": "Rekha Mitra",
+      "current_title": "ML Engineer",
+      "years_experience": 1,
+      "education": "B.Tech Mathematics \u2013 BITS Pilani",
+      "top_skills": [
+        "Computer Vision",
+        "MLOps",
+        "Machine Learning",
+        "Scikit-learn",
+        "Deep Learning",
+        "Power BI"
+      ],
+      "companies": [
+        "Google"
+      ],
+      "scores": {
+        "semantic_similarity": 0.239,
+        "hard_requirements": 0.4,
+        "behavioral_signals": 0.209,
+        "career_trajectory": 0.35,
+        "llm_holistic": 0.413,
+        "final_score": 0.334
+      },
+      "requirement_checks": [
+        [
+          "5+ years experience",
+          false
+        ],
+        [
+          "Python + ML fundamentals",
+          false
+        ],
+        [
+          "Production / MLOps",
+          true
+        ],
+        [
+          "SQL / data pipelines",
+          false
+        ],
+        [
+          "Cloud platform",
+          true
+        ]
+      ],
+      "llm_tier": "No",
+      "strengths": [],
+      "concerns": [
+        "Below 5-year experience threshold"
+      ],
+      "verdict": "Solid 1-yr ML candidate with some technical coverage."
+    },
+    {
+      "rank": 50,
+      "candidate_id": "C024",
+      "name": "Ritu Agarwal",
+      "current_title": "Staff ML Engineer",
+      "years_experience": 1,
+      "education": "B.E. Mathematics \u2013 Anna University",
+      "top_skills": [
+        "Computer Vision",
+        "TensorFlow",
+        "Machine Learning",
+        "LightGBM",
+        "Scikit-learn",
+        "Airflow"
+      ],
+      "companies": [
+        "Nykaa"
+      ],
+      "scores": {
+        "semantic_similarity": 0.103,
+        "hard_requirements": 0.4,
+        "behavioral_signals": 0.109,
+        "career_trajectory": 0.35,
+        "llm_holistic": 0.383,
+        "final_score": 0.286
+      },
+      "requirement_checks": [
+        [
+          "5+ years experience",
+          false
+        ],
+        [
+          "Python + ML fundamentals",
+          false
+        ],
+        [
+          "Production / MLOps",
+          true
+        ],
+        [
+          "SQL / data pipelines",
+          true
+        ],
+        [
+          "Cloud platform",
+          false
+        ]
+      ],
+      "llm_tier": "No",
+      "strengths": [],
+      "concerns": [
+        "Below 5-year experience threshold"
+      ],
+      "verdict": "Solid 1-yr ML candidate with some technical coverage."
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "role": "Senior Machine Learning Engineer",
+  "team": "AI Platform",
+  "company": "FinTech Unicorn (Series D)",
+  "summary": "Building next-gen AI platform for real-time credit decisioning, fraud prevention, and personalised recommendations for 15M+ users. Need a Senior ML Engineer who can own end-to-end model development AND productionise models at scale.",
+  "must_have": [
+    "5+ years of industry ML experience",
+    "Strong Python and ML fundamentals",
+    "Experience productionising models (not just research/notebooks)",
+    "Proficiency with SQL and large-scale data pipelines",
+    "Hands-on with at least one major cloud (AWS / GCP / Azure)",
+    "Experience with Docker / Kubernetes for model serving"
+  ],
+  "nice_to_have": [
+    "Experience in fintech, fraud detection, or credit scoring",
+    "Knowledge of GNNs, causal ML",
+    "Open-source contributions or strong GitHub portfolio",
+    "Publications at top ML venues",
+    "Kaggle Master or above"
+  ],
+  "responsibilities": [
+    "Design, train, and deploy ML models",
+    "Build robust MLOps pipelines",
+    "Mentor junior engineers",
+    "Drive model performance and A/B testing",
+    "Own model reliability in production"
+  ]
+}
